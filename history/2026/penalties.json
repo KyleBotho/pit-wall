@@ -440,6 +440,16 @@
    "published": "2026-11-22T07:16+00:00",
    "doc": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_infringement_-_car_11_-_causing_a_collision_with_car_51.pdf",
    "title": "Doc 61 - Infringement - Car 11 - Causing a collision with Car 51"
+  },
+  {
+   "car": 51,
+   "tla": "CAM",
+   "places": 3,
+   "issued": 22,
+   "target": 22,
+   "published": "2026-11-28T20:00+00:00",
+   "doc": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf",
+   "title": "Doc 36 - Infringement - Car 51 - Unnecessarily impeding of Car 5"
   }
  ]
 }
