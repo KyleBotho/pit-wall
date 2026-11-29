@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T20:40Z",
- "key": "3f34c2f82ad7",
+ "generated": "2026-11-29T18:24Z",
+ "key": "55fe156f25ce",
  "N": 3000,
  "config": {},
  "rounds": [
@@ -1137,9 +1137,9 @@
   "team": 3038,
   "best": 5041,
   "baselines": {
-   "seasonAvg": 13.36,
-   "form": 13.84,
-   "last3": 14.51
+   "seasonAvg": 13.21,
+   "form": 13.85,
+   "last3": 14.46
   },
   "groups": {
    "drivers": {

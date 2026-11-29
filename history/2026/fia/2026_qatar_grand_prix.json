@@ -281,6 +281,63 @@
    "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf",
    "published": "2026-11-28T20:35+00:00",
    "firstSeen": "2026-11-28T20:37+00:00"
+  },
+  {
+   "doc": 40,
+   "title": "Doc 40 - Pre-Race Procedure",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_pre-race_procedure.pdf",
+   "published": "2026-11-29T12:04+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
+  },
+  {
+   "doc": 41,
+   "title": "Doc 41 - Post-Race Procedure",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_post-race_procedure.pdf",
+   "published": "2026-11-29T12:07+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
+  },
+  {
+   "doc": 42,
+   "title": "Doc 42 - Race Director's Competition Notes V3",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_race_directors_competition_notes_v3.pdf",
+   "published": "2026-11-29T13:21+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
+  },
+  {
+   "doc": 43,
+   "title": "Doc 43 - Parts and Parameters been replaced and or changed during Parc Ferme",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf",
+   "published": "2026-11-29T13:54+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00",
+   "read": "parcFerme"
+  },
+  {
+   "doc": 44,
+   "title": "Doc 44 - Final Starting Grid",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+   "published": "2026-11-29T15:00+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
+  },
+  {
+   "doc": 45,
+   "title": "Doc 45 - Summons - Car 18 - Alleged unsafe act",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf",
+   "published": "2026-11-29T17:28+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
+  },
+  {
+   "doc": 46,
+   "title": "Doc 46 - Provisional Race Classification",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_race_classification.pdf",
+   "published": "2026-11-29T17:43+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
+  },
+  {
+   "doc": 47,
+   "title": "Doc 47 - Infringement - Race Deleted Lap Times",
+   "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf",
+   "published": "2026-11-29T17:56+00:00",
+   "firstSeen": "2026-11-29T18:20+00:00"
   }
  ],
  "tech": {
@@ -538,6 +595,48 @@
     "n": 0,
     "reasons": {}
    }
+  },
+  "parcFerme": {
+   "81": [
+    "RHS front brake duct drum infill",
+    "RHS EXH primary (new #4)"
+   ],
+   "1": [
+    "PU harness guide"
+   ],
+   "63": [
+    "LHS front inner brake duct drum"
+   ],
+   "16": [
+    "Headrest pads"
+   ],
+   "23": [
+    "LHS rear brake duct datum frame"
+   ],
+   "30": [
+    "Upper radiator duct fasteners"
+   ],
+   "51": [
+    "LHS rear view mirror lens"
+   ],
+   "27": [
+    "Chassis puck",
+    "LHS front brake duct internals",
+    "RHS T-tray Seeger ring"
+   ],
+   "5": [
+    "LHS and RHS rear brake duct drums"
+   ],
+   "10": [
+    "Chassis buffer panel"
+   ],
+   "11": [
+    "RHS diffuser flick",
+    "RHS front upright and axle assembly"
+   ],
+   "77": [
+    "BBW unit"
+   ]
   }
  }
 }
