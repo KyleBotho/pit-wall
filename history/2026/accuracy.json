@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T22:31Z",
- "key": "408b5c00224d",
+ "generated": "2026-11-29T23:02Z",
+ "key": "500eabe7f416",
  "N": 3000,
  "config": {},
  "rounds": [
@@ -28,9 +28,9 @@
    "gd": 5,
    "frozen": null,
    "walk": {
-    "crps": 9.19,
-    "mae": 12.14,
-    "bias": 5.57,
+    "crps": 9.24,
+    "mae": 12.19,
+    "bias": 5.6,
     "rho": 0.7,
     "team": 271
    }
@@ -39,9 +39,9 @@
    "gd": 6,
    "frozen": null,
    "walk": {
-    "crps": 10.79,
-    "mae": 14.7,
-    "bias": 6.01,
+    "crps": 10.81,
+    "mae": 14.71,
+    "bias": 6.05,
     "rho": 0.48,
     "team": 82
    }
@@ -50,10 +50,10 @@
    "gd": 7,
    "frozen": null,
    "walk": {
-    "crps": 9.3,
-    "mae": 12.75,
-    "bias": 4.33,
-    "rho": 0.76,
+    "crps": 9.21,
+    "mae": 12.59,
+    "bias": 4.28,
+    "rho": 0.77,
     "team": 73
    }
   },
@@ -61,9 +61,9 @@
    "gd": 8,
    "frozen": null,
    "walk": {
-    "crps": 7.06,
-    "mae": 8.87,
-    "bias": 2.19,
+    "crps": 6.99,
+    "mae": 8.78,
+    "bias": 2.23,
     "rho": 0.9,
     "team": 210
    }
@@ -72,9 +72,9 @@
    "gd": 9,
    "frozen": null,
    "walk": {
-    "crps": 8.47,
-    "mae": 13.07,
-    "bias": -4.78,
+    "crps": 8.4,
+    "mae": 12.9,
+    "bias": -4.77,
     "rho": 0.76,
     "team": 273
    }
@@ -83,10 +83,10 @@
    "gd": 10,
    "frozen": null,
    "walk": {
-    "crps": 6.61,
-    "mae": 9.33,
-    "bias": 0.77,
-    "rho": 0.85,
+    "crps": 6.72,
+    "mae": 9.44,
+    "bias": 0.83,
+    "rho": 0.84,
     "team": 180
    }
   },
@@ -94,20 +94,20 @@
    "gd": 11,
    "frozen": null,
    "walk": {
-    "crps": 7.22,
-    "mae": 9.73,
-    "bias": -2.92,
+    "crps": 7.21,
+    "mae": 9.69,
+    "bias": -3.02,
     "rho": 0.74,
-    "team": 181
+    "team": 204
    }
   },
   {
    "gd": 12,
    "frozen": null,
    "walk": {
-    "crps": 7.94,
-    "mae": 9.83,
-    "bias": 3.62,
+    "crps": 7.99,
+    "mae": 9.8,
+    "bias": 3.63,
     "rho": 0.71,
     "team": 211
    }
@@ -116,20 +116,20 @@
    "gd": 13,
    "frozen": null,
    "walk": {
-    "crps": 10.37,
-    "mae": 14.93,
-    "bias": -6.36,
-    "rho": 0.74,
-    "team": 162
+    "crps": 10.39,
+    "mae": 15.02,
+    "bias": -6.41,
+    "rho": 0.75,
+    "team": 238
    }
   },
   {
    "gd": 14,
    "frozen": null,
    "walk": {
-    "crps": 7.39,
-    "mae": 10.13,
-    "bias": 2.51,
+    "crps": 7.38,
+    "mae": 10.06,
+    "bias": 2.49,
     "rho": 0.82,
     "team": 138
    }
@@ -178,10 +178,10 @@
    },
    "walk": {
     "crps": 10.25,
-    "mae": 14.96,
-    "bias": 1.46,
-    "rho": 0.57,
-    "team": 185
+    "mae": 14.97,
+    "bias": 1.54,
+    "rho": 0.59,
+    "team": 175
    }
   },
   {
@@ -227,10 +227,10 @@
     "crps": 11.22
    },
    "walk": {
-    "crps": 11.08,
+    "crps": 11.1,
     "mae": 16.48,
-    "bias": -11.07,
-    "rho": 0.69,
+    "bias": -11.09,
+    "rho": 0.68,
     "team": 191
    }
   },
@@ -277,10 +277,10 @@
     "crps": 10.09
    },
    "walk": {
-    "crps": 10.22,
-    "mae": 13.9,
-    "bias": 3.22,
-    "rho": 0.74,
+    "crps": 10.13,
+    "mae": 13.77,
+    "bias": 3.2,
+    "rho": 0.73,
     "team": 184
    }
   },
@@ -327,10 +327,10 @@
     "crps": 6.89
    },
    "walk": {
-    "crps": 6.91,
-    "mae": 9.49,
-    "bias": -0.93,
-    "rho": 0.72,
+    "crps": 6.95,
+    "mae": 9.47,
+    "bias": -0.92,
+    "rho": 0.73,
     "team": 175
    }
   },
@@ -377,10 +377,10 @@
     "crps": 8.21
    },
    "walk": {
-    "crps": 8.27,
-    "mae": 11.61,
-    "bias": -0.7,
-    "rho": 0.81,
+    "crps": 8.33,
+    "mae": 11.73,
+    "bias": -0.68,
+    "rho": 0.8,
     "team": 157
    }
   },
@@ -427,11 +427,11 @@
     "crps": 7.13
    },
    "walk": {
-    "crps": 7.18,
-    "mae": 10.13,
-    "bias": -5.36,
+    "crps": 7.1,
+    "mae": 10,
+    "bias": -5.28,
     "rho": 0.9,
-    "team": 169
+    "team": 186
    }
   },
   {
@@ -477,32 +477,82 @@
     "crps": 11.57
    },
    "walk": {
-    "crps": 11.52,
-    "mae": 16.45,
-    "bias": -10.05,
-    "rho": 0.69,
+    "crps": 11.62,
+    "mae": 16.56,
+    "bias": -10.08,
+    "rho": 0.68,
     "team": 196
+   }
+  },
+  {
+   "gd": 22,
+   "frozen": {
+    "n": 33,
+    "mae": 7.85,
+    "bias": 2.51,
+    "rho": 0.88,
+    "in50": 0.64,
+    "miss": [
+     {
+      "name": "Aston Martin",
+      "x": -0.7,
+      "y": -34
+     },
+     {
+      "name": "LIN",
+      "x": 7.4,
+      "y": -12
+     },
+     {
+      "name": "Mercedes",
+      "x": 74,
+      "y": 92
+     },
+     {
+      "name": "STR",
+      "x": -2.2,
+      "y": -19
+     },
+     {
+      "name": "PIA",
+      "x": 20.2,
+      "y": 36
+     },
+     {
+      "name": "ALO",
+      "x": -1.5,
+      "y": -16
+     }
+    ],
+    "crps": 6.05
+   },
+   "walk": {
+    "crps": 6.01,
+    "mae": 7.84,
+    "bias": 2.5,
+    "rho": 0.87,
+    "team": 225
    }
   }
  ],
  "frozenGroups": {
   "drivers": {
-   "rounds": 7,
-   "n": 153,
-   "crps": 7.95,
-   "mae": 11.44,
-   "bias": -2.27,
+   "rounds": 8,
+   "n": 175,
+   "crps": 7.55,
+   "mae": 10.82,
+   "bias": -1.71,
    "cover80": null,
-   "cover50": 0.42
+   "cover50": 0.44
   },
   "constructors": {
-   "rounds": 7,
-   "n": 77,
-   "crps": 11.65,
-   "mae": 16.77,
-   "bias": -4.91,
+   "rounds": 8,
+   "n": 88,
+   "crps": 11.12,
+   "mae": 15.99,
+   "bias": -3.9,
    "cover80": null,
-   "cover50": 0.52
+   "cover50": 0.55
   },
   "sprint": {
    "rounds": 1,
@@ -514,13 +564,13 @@
    "cover50": 0.45
   },
   "normal": {
-   "rounds": 6,
-   "n": 197,
-   "crps": 9.01,
-   "mae": 13.15,
-   "bias": -4.21,
+   "rounds": 7,
+   "n": 230,
+   "crps": 8.51,
+   "mae": 12.39,
+   "bias": -3.24,
    "cover80": null,
-   "cover50": 0.45
+   "cover50": 0.48
   },
   "wet": {
    "rounds": 2,
@@ -532,13 +582,13 @@
    "cover50": 0.48
   },
   "dry": {
-   "rounds": 5,
-   "n": 164,
-   "crps": 9.2,
-   "mae": 13.19,
-   "bias": -1.12,
+   "rounds": 6,
+   "n": 197,
+   "crps": 8.57,
+   "mae": 12.3,
+   "bias": -0.51,
    "cover80": null,
-   "cover50": 0.44
+   "cover50": 0.47
   },
   "safety car": {
    "rounds": 4,
@@ -550,13 +600,13 @@
    "cover50": 0.39
   },
   "no safety car": {
-   "rounds": 3,
-   "n": 99,
-   "crps": 8.04,
-   "mae": 11.06,
-   "bias": -1.01,
+   "rounds": 4,
+   "n": 132,
+   "crps": 7.54,
+   "mae": 10.26,
+   "bias": -0.13,
    "cover80": null,
-   "cover50": 0.54
+   "cover50": 0.56
   }
  },
  "challengers": {
@@ -966,85 +1016,160 @@
      "qs": 11.96,
      "mae": 16.42
     }
+   },
+   {
+    "gd": 22,
+    "shipped": {
+     "qs": 6.32,
+     "mae": 7.85
+    },
+    "dnfcauses": {
+     "qs": 6.26,
+     "mae": 7.71
+    },
+    "gridk": {
+     "qs": 6.21,
+     "mae": 7.68
+    },
+    "odds8": {
+     "qs": 6.31,
+     "mae": 7.68
+    },
+    "oddsq": {
+     "qs": 6.35,
+     "mae": 7.94
+    },
+    "ovenv": {
+     "qs": 6.22,
+     "mae": 7.82
+    },
+    "ovgain": {
+     "qs": 6.29,
+     "mae": 7.79
+    },
+    "ovhl6": {
+     "qs": 6.8,
+     "mae": 8.24
+    },
+    "pool8": {
+     "qs": 6.36,
+     "mae": 8.13
+    },
+    "prac60": {
+     "qs": 6.09,
+     "mae": 7.36
+    },
+    "qskew2": {
+     "qs": 6.28,
+     "mae": 7.78
+    },
+    "qtight": {
+     "qs": 6.29,
+     "mae": 7.83
+    },
+    "racectx": {
+     "qs": 6.38,
+     "mae": 7.91
+    },
+    "racepool": {
+     "qs": 6.32,
+     "mae": 7.82
+    },
+    "raincal": {
+     "skip": true,
+     "why": "same as shipped"
+    },
+    "sctimed": {
+     "qs": 6.27,
+     "mae": 7.83
+    },
+    "sprintskill": {
+     "skip": true,
+     "why": "same as shipped"
+    },
+    "wetskill": {
+     "skip": true,
+     "why": "same as shipped"
+    }
    }
   ],
   "summary": [
    {
     "id": "dnfcauses",
     "label": "Retirements by cause (team mechanical + field incidents)",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
-    "dqs": 0.1,
+    "dqs": 0.08,
     "dqsSe": 0.05,
-    "dmae": 0.15
+    "dmae": 0.11
    },
    {
     "id": "odds8",
     "label": "Market fit run to (near) convergence: 8 steps on 5,000 sims",
-    "n": 5,
+    "n": 6,
     "skipped": 1,
-    "dqs": 0.05,
+    "dqs": 0.04,
     "dqsSe": 0.05,
-    "dmae": 0.06
+    "dmae": 0.02
    },
    {
     "id": "oddsq",
     "label": "Market lines weighted by their bid-ask spread",
-    "n": 5,
+    "n": 6,
     "skipped": 1,
-    "dqs": -0.02,
-    "dqsSe": 0.04,
-    "dmae": -0.03
+    "dqs": -0.01,
+    "dqsSe": 0.03,
+    "dmae": -0.01
    },
    {
     "id": "ovenv",
     "label": "Race-wide overtaking factor (a race runs high or low for everyone)",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
-    "dqs": -0.04,
+    "dqs": -0.05,
     "dqsSe": 0.02,
     "dmae": -0.02
    },
    {
     "id": "ovhl6",
     "label": "Overtake level weighted to recent rounds (half-life 6)",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
-    "dqs": -0.03,
-    "dqsSe": 0.04,
-    "dmae": -0.04
+    "dqs": 0.05,
+    "dqsSe": 0.08,
+    "dmae": 0.02
    },
    {
     "id": "qskew2",
     "label": "Qualifying noise skewed (shape 2)",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
-    "dqs": -0.02,
-    "dqsSe": 0.02,
-    "dmae": -0.02
+    "dqs": -0.03,
+    "dqsSe": 0.01,
+    "dmae": -0.03
    },
    {
     "id": "racectx",
     "label": "Race pace from the lap model (tyres, fuel, traffic)",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
     "dqs": 0.07,
-    "dqsSe": 0.08,
-    "dmae": 0.14
+    "dqsSe": 0.07,
+    "dmae": 0.13
    },
    {
     "id": "racepool",
     "label": "Race pace from the lap model, its tyre / fuel / traffic terms pooled across races",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
-    "dqs": 0.1,
-    "dqsSe": 0.09,
-    "dmae": 0.17
+    "dqs": 0.09,
+    "dqsSe": 0.08,
+    "dmae": 0.14
    },
    {
     "id": "sctimed",
     "label": "Safety car timed: a late one reshuffles the order, an early one hardly",
-    "n": 6,
+    "n": 7,
     "skipped": 0,
     "dqs": -0.03,
     "dqsSe": 0.02,
@@ -1054,7 +1179,7 @@
     "id": "sprintskill",
     "label": "Sprint race skill per driver (past seasons + this one, shrunk)",
     "n": 1,
-    "skipped": 5,
+    "skipped": 6,
     "dqs": 0.14,
     "dqsSe": null,
     "dmae": 0.36
@@ -1063,7 +1188,7 @@
     "id": "wetskill",
     "label": "Wet qualifying skill per driver (past seasons + this one, shrunk)",
     "n": 4,
-    "skipped": 2,
+    "skipped": 3,
     "dqs": -0.03,
     "dqsSe": 0.03,
     "dmae": -0.02
@@ -1071,53 +1196,53 @@
    {
     "id": "qtight",
     "label": "Qualifying noise halved (0.1% of a lap)",
-    "n": 5,
+    "n": 6,
     "skipped": 0,
     "dqs": -0.02,
-    "dqsSe": 0.02,
+    "dqsSe": 0.01,
     "dmae": 0
    },
    {
     "id": "gridk",
     "label": "Grid cost concave (K 8) + places gained linear",
-    "n": 4,
+    "n": 5,
     "skipped": 0,
-    "dqs": -0.15,
-    "dqsSe": 0.09,
+    "dqs": -0.14,
+    "dqsSe": 0.07,
     "dmae": -0.18
    },
    {
     "id": "ovgain",
     "label": "Overtakes: places gained count linearly",
-    "n": 4,
+    "n": 5,
     "skipped": 0,
     "dqs": -0.02,
     "dqsSe": 0.01,
-    "dmae": -0.02
+    "dmae": -0.03
    },
    {
     "id": "pool8",
     "label": "Pooled with the naive forecast (season average + spread), 80% sim",
-    "n": 4,
+    "n": 5,
     "skipped": 0,
-    "dqs": 0.01,
-    "dqsSe": 0.07,
-    "dmae": 0.08
+    "dqs": 0.02,
+    "dqsSe": 0.05,
+    "dmae": 0.12
    },
    {
     "id": "prac60",
     "label": "Practice short runs weigh more: 60% into qualifying pace, 30% into race pace",
-    "n": 4,
+    "n": 5,
     "skipped": 0,
-    "dqs": -0.01,
-    "dqsSe": 0.09,
-    "dmae": 0.05
+    "dqs": -0.05,
+    "dqsSe": 0.08,
+    "dmae": -0.06
    },
    {
     "id": "raincal",
     "label": "Rain chances recalibrated to the wet sessions seen this season",
     "n": 2,
-    "skipped": 2,
+    "skipped": 3,
     "dqs": -0.07,
     "dqsSe": 0.03,
     "dmae": -0.07
@@ -1126,16 +1251,16 @@
  },
  "season": {
   "from": 5,
-  "crps": 8.81,
-  "mae": 12.27,
-  "maeD": 10.67,
-  "maeC": 15.46,
-  "bias": -0.73,
-  "rho": 0.74,
-  "cover80": 0.79,
-  "cover50": 0.51,
-  "team": 3038,
-  "best": 5041,
+  "crps": 8.66,
+  "mae": 12,
+  "maeD": 10.44,
+  "maeC": 15.12,
+  "bias": -0.55,
+  "rho": 0.75,
+  "cover80": 0.8,
+  "cover50": 0.52,
+  "team": 3369,
+  "best": 5294,
   "baselines": {
    "seasonAvg": 13.15,
    "form": 13.75,
@@ -1143,79 +1268,79 @@
   },
   "groups": {
    "drivers": {
-    "rounds": 17,
-    "n": 374,
-    "crps": 7.7,
-    "mae": 10.67,
-    "bias": -0.49,
-    "cover80": 0.79,
-    "cover50": 0.51
+    "rounds": 18,
+    "n": 396,
+    "crps": 7.56,
+    "mae": 10.44,
+    "bias": -0.34,
+    "cover80": 0.8,
+    "cover50": 0.52
    },
    "constructors": {
-    "rounds": 17,
-    "n": 187,
-    "crps": 11.04,
-    "mae": 15.46,
-    "bias": -1.21,
-    "cover80": 0.8,
-    "cover50": 0.5
+    "rounds": 18,
+    "n": 198,
+    "crps": 10.85,
+    "mae": 15.12,
+    "bias": -0.97,
+    "cover80": 0.81,
+    "cover50": 0.52
    },
    "sprint": {
     "rounds": 4,
     "n": 132,
-    "crps": 8.96,
-    "mae": 12.24,
-    "bias": 1.91,
+    "crps": 8.94,
+    "mae": 12.17,
+    "bias": 1.92,
     "cover80": 0.85,
-    "cover50": 0.58
+    "cover50": 0.59
    },
    "normal": {
-    "rounds": 13,
-    "n": 429,
-    "crps": 8.77,
-    "mae": 12.27,
-    "bias": -1.55,
-    "cover80": 0.78,
-    "cover50": 0.48
+    "rounds": 14,
+    "n": 462,
+    "crps": 8.58,
+    "mae": 11.95,
+    "bias": -1.25,
+    "cover80": 0.79,
+    "cover50": 0.5
    },
    "wet": {
     "rounds": 3,
     "n": 99,
-    "crps": 8.74,
-    "mae": 12.14,
-    "bias": -4.27,
-    "cover80": 0.82,
+    "crps": 8.73,
+    "mae": 12.1,
+    "bias": -4.25,
+    "cover80": 0.81,
     "cover50": 0.58,
     "cond": null
    },
    "dry": {
-    "rounds": 14,
-    "n": 462,
-    "crps": 8.83,
-    "mae": 12.29,
-    "bias": 0.02,
-    "cover80": 0.79,
-    "cover50": 0.49,
+    "rounds": 15,
+    "n": 495,
+    "crps": 8.64,
+    "mae": 11.98,
+    "bias": 0.19,
+    "cover80": 0.8,
+    "cover50": 0.51,
     "cond": null
    },
    "safety car": {
     "rounds": 8,
     "n": 264,
-    "crps": 9.67,
-    "mae": 13.94,
-    "bias": -3.09,
-    "cover80": 0.73,
+    "crps": 9.7,
+    "mae": 13.98,
+    "bias": -3.08,
+    "cover80": 0.72,
     "cover50": 0.42,
     "cond": null
    },
    "no safety car": {
-    "rounds": 9,
-    "n": 297,
-    "crps": 8.05,
-    "mae": 10.78,
-    "bias": 1.36,
-    "cover80": 0.85,
-    "cover50": 0.59,
+    "rounds": 10,
+    "n": 330,
+    "crps": 7.82,
+    "mae": 10.42,
+    "bias": 1.47,
+    "cover80": 0.87,
+    "cover50": 0.6,
     "cond": null
    }
   }

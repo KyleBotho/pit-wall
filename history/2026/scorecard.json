@@ -22,7 +22,7 @@
  "perRound": [
   {
    "gd": 5,
-   "crps": 9.19,
+   "crps": 9.24,
    "crpsNaive": 8.999,
    "mae": 12.38,
    "maeNaive": 12.58,
@@ -32,7 +32,7 @@
   },
   {
    "gd": 6,
-   "crps": 10.79,
+   "crps": 10.81,
    "crpsNaive": 12.377,
    "mae": 14.71,
    "maeNaive": 17.97,
@@ -42,7 +42,7 @@
   },
   {
    "gd": 7,
-   "crps": 9.3,
+   "crps": 9.21,
    "crpsNaive": 9.76,
    "mae": 12.81,
    "maeNaive": 12.97,
@@ -52,7 +52,7 @@
   },
   {
    "gd": 8,
-   "crps": 7.06,
+   "crps": 6.99,
    "crpsNaive": 7.903,
    "mae": 9.33,
    "maeNaive": 10.49,
@@ -62,7 +62,7 @@
   },
   {
    "gd": 9,
-   "crps": 8.47,
+   "crps": 8.4,
    "crpsNaive": 11.353,
    "mae": 14.53,
    "maeNaive": 14.53,
@@ -72,7 +72,7 @@
   },
   {
    "gd": 10,
-   "crps": 6.61,
+   "crps": 6.72,
    "crpsNaive": 9.017,
    "mae": 10.46,
    "maeNaive": 12.0,
@@ -82,7 +82,7 @@
   },
   {
    "gd": 11,
-   "crps": 7.22,
+   "crps": 7.21,
    "crpsNaive": 8.657,
    "mae": 9.32,
    "maeNaive": 12.09,
@@ -92,7 +92,7 @@
   },
   {
    "gd": 12,
-   "crps": 7.94,
+   "crps": 7.99,
    "crpsNaive": 9.66,
    "mae": 10.57,
    "maeNaive": 12.75,
@@ -102,7 +102,7 @@
   },
   {
    "gd": 13,
-   "crps": 10.37,
+   "crps": 10.39,
    "crpsNaive": 11.72,
    "mae": 17.66,
    "maeNaive": 15.75,
@@ -112,7 +112,7 @@
   },
   {
    "gd": 14,
-   "crps": 7.39,
+   "crps": 7.38,
    "crpsNaive": 8.024,
    "mae": 10.12,
    "maeNaive": 10.51,
@@ -132,7 +132,7 @@
   },
   {
    "gd": 16,
-   "crps": 11.08,
+   "crps": 11.1,
    "crpsNaive": 11.003,
    "mae": 16.51,
    "maeNaive": 15.02,
@@ -142,7 +142,7 @@
   },
   {
    "gd": 17,
-   "crps": 10.22,
+   "crps": 10.13,
    "crpsNaive": 9.679,
    "mae": 13.7,
    "maeNaive": 14.21,
@@ -152,7 +152,7 @@
   },
   {
    "gd": 18,
-   "crps": 6.91,
+   "crps": 6.95,
    "crpsNaive": 7.88,
    "mae": 9.38,
    "maeNaive": 10.39,
@@ -162,7 +162,7 @@
   },
   {
    "gd": 19,
-   "crps": 8.27,
+   "crps": 8.33,
    "crpsNaive": 8.6,
    "mae": 11.46,
    "maeNaive": 12.87,
@@ -172,7 +172,7 @@
   },
   {
    "gd": 20,
-   "crps": 7.18,
+   "crps": 7.1,
    "crpsNaive": 7.039,
    "mae": 10.04,
    "maeNaive": 8.88,
@@ -182,7 +182,7 @@
   },
   {
    "gd": 21,
-   "crps": 11.52,
+   "crps": 11.62,
    "crpsNaive": 13.179,
    "mae": 16.55,
    "maeNaive": 17.85,
@@ -192,7 +192,7 @@
   },
   {
    "gd": 22,
-   "crps": null,
+   "crps": 6.01,
    "crpsNaive": 6.792,
    "mae": 7.85,
    "maeNaive": 9.62,
@@ -202,13 +202,13 @@
   }
  ],
  "T1": {
-  "rounds": 17,
-  "crps": 8.81,
-  "crpsNaive": 9.763,
+  "rounds": 18,
+  "crps": 8.657,
+  "crpsNaive": 9.598,
   "skill": 0.098,
-  "dCrps": -0.953,
-  "se": 0.229,
-  "target2x": 7.86
+  "dCrps": -0.941,
+  "se": 0.212,
+  "target2x": 7.72
  },
  "mae": {
   "model": 12.34,
