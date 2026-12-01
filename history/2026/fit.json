@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T14:15Z",
+ "generated": "2026-12-01T22:01Z",
  "N": 4000,
  "passes": 1,
  "rounds": [
@@ -19,64 +19,33 @@
   18,
   19,
   20,
-  21
+  21,
+  22
  ],
  "holdout": {
   "rounds": [
-   19,
    20,
-   21
+   21,
+   22
   ],
-  "shipped": 8.976,
-  "fitted": 9.012,
-  "dCrps": 0.036,
-  "se": 0.07,
+  "shipped": 8.192,
+  "fitted": 8.234,
+  "dCrps": 0.043,
+  "se": 0.007,
   "folds": [
-   {
-    "gd": 19,
-    "train": [
-     5,
-     18
-    ],
-    "shipped": 8.317,
-    "fitted": 8.229,
-    "dCrps": -0.088,
-    "changes": [
-     {
-      "setting": "SIM.qSd",
-      "fitted": 0.16
-     },
-     {
-      "setting": "SIM.rSd",
-      "fitted": 0.25
-     },
-     {
-      "setting": "SIM.tau",
-      "fitted": 0.05
-     }
-    ]
-   },
    {
     "gd": 20,
     "train": [
      5,
      19
     ],
-    "shipped": 7.092,
-    "fitted": 7.248,
-    "dCrps": 0.156,
+    "shipped": 7.064,
+    "fitted": 7.114,
+    "dCrps": 0.05,
     "changes": [
      {
-      "setting": "SIM.qSd",
-      "fitted": 0.16
-     },
-     {
-      "setting": "SIM.rSd",
-      "fitted": 0.2
-     },
-     {
-      "setting": "SIM.tau",
-      "fitted": 0.04
+      "setting": "SIM.teamSd",
+      "fitted": 0
      }
     ]
    },
@@ -86,59 +55,71 @@
      5,
      20
     ],
-    "shipped": 11.518,
-    "fitted": 11.558,
-    "dCrps": 0.041,
+    "shipped": 11.515,
+    "fitted": 11.564,
+    "dCrps": 0.049,
     "changes": [
      {
-      "setting": "SIM.qSd",
-      "fitted": 0.16
-     },
-     {
-      "setting": "SIM.rSd",
-      "fitted": 0.2
-     },
-     {
-      "setting": "SIM.incident",
+      "setting": "SIM.teamSd",
       "fitted": 0
+     }
+    ]
+   },
+   {
+    "gd": 22,
+    "train": [
+     5,
+     21
+    ],
+    "shipped": 5.997,
+    "fitted": 6.025,
+    "dCrps": 0.029,
+    "changes": [
+     {
+      "setting": "SIM.teamSd",
+      "fitted": 0
+     },
+     {
+      "setting": "SIM.tau",
+      "fitted": 0.04
      }
     ]
    }
   ]
  },
  "shipped": {
-  "crps": 8.82,
-  "mae": 12.265,
-  "rho": 0.741,
-  "cover80": 0.793,
-  "cover50": 0.506
+  "crps": 8.656,
+  "mae": 12.011,
+  "rho": 0.747,
+  "cover80": 0.798,
+  "cover50": 0.512
  },
  "fitted": {
-  "crps": 8.792,
-  "mae": 12.239,
-  "rho": 0.741,
-  "cover80": 0.797,
-  "cover50": 0.517
+  "crps": 8.636,
+  "mae": 11.996,
+  "rho": 0.749,
+  "cover80": 0.795,
+  "cover50": 0.524
  },
  "changes": [
   {
    "setting": "SIM.qSd",
    "shipped": 0.2,
-   "fitted": 0.16,
-   "folds": 3
-  },
-  {
-   "setting": "SIM.rSd",
-   "shipped": 0.15,
-   "fitted": 0.2,
-   "folds": 2
+   "fitted": 0.12,
+   "folds": 0
   },
   {
    "setting": "SIM.tau",
    "shipped": 0.07,
-   "fitted": 0.04,
-   "folds": 1
+   "fitted": 0.03,
+   "folds": 0
+  },
+  {
+   "setting": "SIM.scNoise",
+   "shipped": 1.35,
+   "fitted": 1.6,
+   "folds": 0
   }
  ],
- "minutes": 15.1
+ "minutes": 22.1
 }
