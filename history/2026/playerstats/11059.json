@@ -785,13 +785,21 @@
             "Value": 3
           }
         ]
+      },
+      {
+        "GamedayId": 23,
+        "PlayerValue": 8.2,
+        "OldPlayerValue": 7.6,
+        "IsPlayed": 0,
+        "IsActive": 1,
+        "StatsWise": []
       }
     ],
     "TourWiseStats": [
       {
         "TourId": 4,
-        "PlayerValue": 7.6,
-        "OldPlayerValue": 7.0,
+        "PlayerValue": 8.2,
+        "OldPlayerValue": 7.6,
         "IsPlayed": 1,
         "IsActive": 1,
         "StatsWise": [
@@ -2024,7 +2032,7 @@
             "RaceDayId": 7418,
             "TeamId": 23,
             "DateTime": "11/27/2026 00:00:00",
-            "MatchStatus": "5",
+            "MatchStatus": "4",
             "MeetingLocation": "Lusail",
             "MeetingNumber": 22,
             "MeetingName": "Qatar Grand Prix",
@@ -2035,6 +2043,54 @@
             "SessionType": "Race",
             "SessionNumber": "0",
             "SessionStartDate": "2026-11-29T19:00:00+03:00",
+            "Season": "2026",
+            "SelectedPercentage": "20",
+            "CapSelectedPercentage": "1"
+          }
+        ]
+      },
+      {
+        "GamedayId": 23,
+        "TourId": 4,
+        "RaceDayWise": [
+          {
+            "PlayerValue": 8.2,
+            "OldPlayerValue": 7.6,
+            "RaceDayId": 7422,
+            "TeamId": 23,
+            "DateTime": "12/04/2026 00:00:00",
+            "MatchStatus": "1",
+            "MeetingLocation": "Yas Marina",
+            "MeetingNumber": 23,
+            "MeetingName": "Abu Dhabi Grand Prix",
+            "CountryId": 22,
+            "CountryName": "United Arab Emirates",
+            "CircuitOfficialName": "Yas Marina Circuit",
+            "SessionName": "Qualifying",
+            "SessionType": "Qualifying",
+            "SessionNumber": "0",
+            "SessionStartDate": "2026-12-05T18:00:00+04:00",
+            "Season": "2026",
+            "SelectedPercentage": "20",
+            "CapSelectedPercentage": "1"
+          },
+          {
+            "PlayerValue": 8.2,
+            "OldPlayerValue": 7.6,
+            "RaceDayId": 7423,
+            "TeamId": 23,
+            "DateTime": "12/04/2026 00:00:00",
+            "MatchStatus": "0",
+            "MeetingLocation": "Yas Marina",
+            "MeetingNumber": 23,
+            "MeetingName": "Abu Dhabi Grand Prix",
+            "CountryId": 22,
+            "CountryName": "United Arab Emirates",
+            "CircuitOfficialName": "Yas Marina Circuit",
+            "SessionName": "Race",
+            "SessionType": "Race",
+            "SessionNumber": "0",
+            "SessionStartDate": "2026-12-06T17:00:00+04:00",
             "Season": "2026",
             "SelectedPercentage": "20",
             "CapSelectedPercentage": "1"
@@ -3832,7 +3888,7 @@
             "OldPlayerValue": 7.0,
             "RaceDayId": 7418,
             "DateTime": "11/27/2026 00:00:00",
-            "MatchStatus": "5",
+            "MatchStatus": "4",
             "MeetingLocation": "Lusail",
             "MeetingNumber": 22,
             "MeetingName": "Qatar Grand Prix",
@@ -3869,12 +3925,38 @@
             ]
           }
         ]
+      },
+      {
+        "GamedayId": 23,
+        "TourId": 4,
+        "RaceDayWise": [
+          {
+            "PlayerValue": 8.2,
+            "OldPlayerValue": 7.6,
+            "RaceDayId": 7422,
+            "DateTime": "12/04/2026 00:00:00",
+            "MatchStatus": "1",
+            "MeetingLocation": "Yas Marina",
+            "MeetingNumber": 23,
+            "MeetingName": "Abu Dhabi Grand Prix",
+            "CountryId": 22,
+            "CountryName": "United Arab Emirates",
+            "CircuitOfficialName": "Yas Marina Circuit",
+            "SessionName": "Qualifying",
+            "SessionType": "Qualifying",
+            "SessionNumber": "0",
+            "SessionStartDate": "2026-12-05T18:00:00+04:00",
+            "Season": "2026",
+            "IsPlayed": 0,
+            "StatsWise": []
+          }
+        ]
       }
     ]
   },
   "FeedTime": {
-    "UTCTime": "11/29/2026 7:10:13 PM",
-    "ISTTime": "11/30/2026 12:40:13 AM",
-    "CESTTime": "11/29/2026 8:10:13 PM"
+    "UTCTime": "12/2/2026 3:13:26 AM",
+    "ISTTime": "12/2/2026 8:43:26 AM",
+    "CESTTime": "12/2/2026 4:13:26 AM"
   }
 }

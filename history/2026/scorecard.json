@@ -192,29 +192,29 @@
   },
   {
    "gd": 22,
-   "crps": 6.01,
-   "crpsNaive": 6.792,
-   "mae": 7.85,
-   "maeNaive": 9.62,
+   "crps": 5.92,
+   "crpsNaive": 6.741,
+   "mae": 7.6,
+   "maeNaive": 9.31,
    "team": 225,
-   "teamNaive": 200,
+   "teamNaive": 210,
    "teamBest": 253
   }
  ],
  "T1": {
   "rounds": 18,
-  "crps": 8.657,
-  "crpsNaive": 9.598,
+  "crps": 8.652,
+  "crpsNaive": 9.595,
   "skill": 0.098,
-  "dCrps": -0.941,
+  "dCrps": -0.943,
   "se": 0.212,
-  "target2x": 7.72
+  "target2x": 7.71
  },
  "mae": {
-  "model": 12.34,
-  "naive": 13.14,
+  "model": 12.33,
+  "naive": 13.13,
   "d": -0.8,
-  "se": 0.33
+  "se": 0.32
  },
  "T2": {
   "D": {
@@ -234,11 +234,11 @@
  },
  "T3": {
   "team": 3370,
-  "teamNaive": 3491,
+  "teamNaive": 3501,
   "teamBest": 5289,
-  "perRound": -6.7,
-  "se": 10.3,
-  "sdPerRound": 43.7
+  "perRound": -7.3,
+  "se": 10.2,
+  "sdPerRound": 43.3
  },
  "T3b": {
   "rounds": [

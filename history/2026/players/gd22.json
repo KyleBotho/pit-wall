@@ -1995,8 +1995,8 @@
         "DriverTLA": "RBS",
         "DriverReference": "",
         "CountryName": "",
-        "OverallPpints": "664.00",
-        "GamedayPoints": "19.00",
+        "OverallPpints": "674.00",
+        "GamedayPoints": "29.00",
         "SelectedPercentage": "33",
         "CaptainSelectedPercentage": "0",
         "OldPlayerValue": 18.3,
@@ -2009,9 +2009,9 @@
         "HighestChampFinishCount": 0,
         "FastestPitstopAwardCount": 0,
         "QualifyingPoints": "14",
-        "RacePoints": "5",
+        "RacePoints": "15",
         "SprintPoints": "",
-        "NoNegativePoints": "39.00",
+        "NoNegativePoints": "49.00",
         "F1PlayerId": "636",
         "FirstName": "Racing Bulls",
         "LastName": "Racing Bulls",
@@ -2025,8 +2025,8 @@
           {
             "sessionnumber": 2,
             "sessiontype": "Race",
-            "points": 5,
-            "nonegative_points": 25
+            "points": 15,
+            "nonegative_points": 35
           }
         ],
         "AdditionalStats": {
@@ -2039,13 +2039,13 @@
           "total_position_pts": 169.0,
           "total_position_gained_lost": 94.0,
           "total_dnf_dq_pts": -130.0,
-          "value_for_money": 1.6
+          "value_for_money": 1.62
         },
         "old_Value": 0.0,
         "new_value": 0.0,
-        "ProjectedGamedayPoints": "19.00",
-        "ProjectedNoNegativePoints": "39.00",
-        "ProjectedOverallPpints": "664.00"
+        "ProjectedGamedayPoints": "29.00",
+        "ProjectedNoNegativePoints": "49.00",
+        "ProjectedOverallPpints": "674.00"
       },
       {
         "PlayerId": "23",
@@ -2445,9 +2445,9 @@
       }
     ],
     "FeedTime": {
-      "UTCTime": "11/29/2026 10:36:14 PM",
-      "ISTTime": "11/30/2026 4:06:14 AM",
-      "CESTTime": "11/29/2026 11:36:14 PM"
+      "UTCTime": "12/1/2026 12:09:17 PM",
+      "ISTTime": "12/1/2026 5:39:17 PM",
+      "CESTTime": "12/1/2026 1:09:17 PM"
     }
   },
   "Meta": {
@@ -2455,9 +2455,9 @@
     "RetVal": 1,
     "Success": true,
     "Timestamp": {
-      "UTCTime": "11/29/2026 10:36:14 PM",
-      "ISTTime": "11/30/2026 4:06:14 AM",
-      "CESTTime": "11/29/2026 11:36:14 PM"
+      "UTCTime": "12/1/2026 12:09:17 PM",
+      "ISTTime": "12/1/2026 5:39:17 PM",
+      "CESTTime": "12/1/2026 1:09:17 PM"
     },
     "StatusCode": 200,
     "Maintenance": ""
