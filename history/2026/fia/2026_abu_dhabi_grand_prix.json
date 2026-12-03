@@ -1,0 +1,41 @@
+{
+ "event": "2026_abu_dhabi_grand_prix",
+ "docs": [
+  {
+   "doc": 1,
+   "title": "Doc 1 - Competition Visa",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_visa.pdf",
+   "published": "2026-12-02T10:01+00:00",
+   "firstSeen": "2026-12-03T06:20+00:00"
+  },
+  {
+   "doc": 2,
+   "title": "Doc 2 - Competition Notes - Pirelli Preview",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_pirelli_preview.pdf",
+   "published": "2026-12-02T10:17+00:00",
+   "firstSeen": "2026-12-03T06:20+00:00",
+   "read": "tyres"
+  },
+  {
+   "doc": 3,
+   "title": "Doc 3 - Timetable V2",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_timetable_v2.pdf",
+   "published": "2026-12-02T13:02+00:00",
+   "firstSeen": "2026-12-03T06:20+00:00"
+  }
+ ],
+ "tech": {
+  "tyres": {
+   "compounds": [
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "q3": "C5",
+   "race": [
+    "C3",
+    "C4"
+   ]
+  }
+ }
+}
