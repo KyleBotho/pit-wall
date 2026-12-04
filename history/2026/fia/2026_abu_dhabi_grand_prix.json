@@ -86,6 +86,21 @@
    "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_self_scrutineering.pdf",
    "published": "2026-12-04T06:01+00:00",
    "firstSeen": "2026-12-04T06:20+00:00"
+  },
+  {
+   "doc": 13,
+   "title": "Doc 13 - Entry List",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_entry_list.pdf",
+   "published": "2026-12-04T06:25+00:00",
+   "firstSeen": "2026-12-04T08:11+00:00"
+  },
+  {
+   "doc": 14,
+   "title": "Doc 14 - Car Presentation Submissions",
+   "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
+   "published": "2026-12-04T07:00+00:00",
+   "firstSeen": "2026-12-04T08:11+00:00",
+   "read": "upgrades"
   }
  ],
  "tech": {
@@ -299,6 +314,58 @@
     "ES": 4,
     "PU-CE": 4,
     "PU-ANC": 5
+   }
+  },
+  "upgrades": {
+   "MCL": {
+    "n": 0,
+    "reasons": {}
+   },
+   "MER": {
+    "n": 1,
+    "reasons": {
+     "Performance": 1
+    }
+   },
+   "RED": {
+    "n": 1,
+    "reasons": {
+     "Performance": 1
+    }
+   },
+   "FER": {
+    "n": 0,
+    "reasons": {}
+   },
+   "WIL": {
+    "n": 0,
+    "reasons": {}
+   },
+   "VRB": {
+    "n": 0,
+    "reasons": {}
+   },
+   "AST": {
+    "n": 0,
+    "reasons": {}
+   },
+   "HAA": {
+    "n": 0,
+    "reasons": {}
+   },
+   "AUD": {
+    "n": 1,
+    "reasons": {
+     "Performance": 1
+    }
+   },
+   "ALP": {
+    "n": 0,
+    "reasons": {}
+   },
+   "CAD": {
+    "n": 0,
+    "reasons": {}
    }
   }
  }
