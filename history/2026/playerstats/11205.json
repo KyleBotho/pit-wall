@@ -104,7 +104,7 @@
         "GamedayId": 23,
         "PlayerValue": 4.2,
         "OldPlayerValue": 4.8,
-        "IsPlayed": 0,
+        "IsPlayed": 1,
         "IsActive": 1,
         "StatsWise": [
           {
@@ -177,7 +177,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-07T18:00:00+00:00",
+            "SessionStartDate": "2026-11-07T15:00:00-03:00",
             "Season": "2026",
             "SelectedPercentage": "0",
             "CapSelectedPercentage": "0"
@@ -198,7 +198,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-08T17:00:00+00:00",
+            "SessionStartDate": "2026-11-08T14:00:00-03:00",
             "Season": "2026",
             "SelectedPercentage": "0",
             "CapSelectedPercentage": "0"
@@ -225,7 +225,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-21T04:00:00+00:00",
+            "SessionStartDate": "2026-11-20T20:00:00-08:00",
             "Season": "2026",
             "SelectedPercentage": "0",
             "CapSelectedPercentage": "0"
@@ -246,7 +246,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-22T04:00:00+00:00",
+            "SessionStartDate": "2026-11-21T20:00:00-08:00",
             "Season": "2026",
             "SelectedPercentage": "0",
             "CapSelectedPercentage": "0"
@@ -273,7 +273,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-28T18:00:00+00:00",
+            "SessionStartDate": "2026-11-28T21:00:00+03:00",
             "Season": "2026",
             "SelectedPercentage": "1",
             "CapSelectedPercentage": "0"
@@ -294,7 +294,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-29T16:00:00+00:00",
+            "SessionStartDate": "2026-11-29T19:00:00+03:00",
             "Season": "2026",
             "SelectedPercentage": "1",
             "CapSelectedPercentage": "0"
@@ -311,7 +311,7 @@
             "RaceDayId": 7422,
             "TeamId": 26,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "2",
+            "MatchStatus": "5",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -321,7 +321,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-12-05T14:00:00+00:00",
+            "SessionStartDate": "2026-12-05T18:00:00+04:00",
             "Season": "2026",
             "SelectedPercentage": "1",
             "CapSelectedPercentage": "0"
@@ -332,7 +332,7 @@
             "RaceDayId": 7423,
             "TeamId": 26,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "0",
+            "MatchStatus": "1",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -342,7 +342,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-12-06T13:00:00+00:00",
+            "SessionStartDate": "2026-12-06T17:00:00+04:00",
             "Season": "2026",
             "SelectedPercentage": "1",
             "CapSelectedPercentage": "0"
@@ -370,7 +370,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-07T18:00:00+00:00",
+            "SessionStartDate": "2026-11-07T15:00:00-03:00",
             "Season": "2026",
             "IsPlayed": 1,
             "StatsWise": [
@@ -396,7 +396,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-08T17:00:00+00:00",
+            "SessionStartDate": "2026-11-08T14:00:00-03:00",
             "Season": "2026",
             "IsPlayed": 1,
             "StatsWise": [
@@ -438,7 +438,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-21T04:00:00+00:00",
+            "SessionStartDate": "2026-11-20T20:00:00-08:00",
             "Season": "2026",
             "IsPlayed": 1,
             "StatsWise": [
@@ -464,7 +464,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-22T04:00:00+00:00",
+            "SessionStartDate": "2026-11-21T20:00:00-08:00",
             "Season": "2026",
             "IsPlayed": 1,
             "StatsWise": [
@@ -511,7 +511,7 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-28T18:00:00+00:00",
+            "SessionStartDate": "2026-11-28T21:00:00+03:00",
             "Season": "2026",
             "IsPlayed": 1,
             "StatsWise": [
@@ -537,7 +537,7 @@
             "SessionName": "Race",
             "SessionType": "Race",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-11-29T16:00:00+00:00",
+            "SessionStartDate": "2026-11-29T19:00:00+03:00",
             "Season": "2026",
             "IsPlayed": 1,
             "StatsWise": [
@@ -574,7 +574,7 @@
             "OldPlayerValue": 4.8,
             "RaceDayId": 7422,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "5",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -584,9 +584,9 @@
             "SessionName": "Qualifying",
             "SessionType": "Qualifying",
             "SessionNumber": "0",
-            "SessionStartDate": "2026-12-05T14:00:00+00:00",
+            "SessionStartDate": "2026-12-05T18:00:00+04:00",
             "Season": "2026",
-            "IsPlayed": 0,
+            "IsPlayed": 1,
             "StatsWise": [
               {
                 "Frequency": "18th",
@@ -594,14 +594,34 @@
                 "Value": 0
               }
             ]
+          },
+          {
+            "PlayerValue": 4.2,
+            "OldPlayerValue": 4.8,
+            "RaceDayId": 7423,
+            "DateTime": "12/04/2026 00:00:00",
+            "MatchStatus": "1",
+            "MeetingLocation": "Yas Marina",
+            "MeetingNumber": 23,
+            "MeetingName": "Abu Dhabi Grand Prix",
+            "CountryId": 22,
+            "CountryName": "United Arab Emirates",
+            "CircuitOfficialName": "Yas Marina Circuit",
+            "SessionName": "Race",
+            "SessionType": "Race",
+            "SessionNumber": "0",
+            "SessionStartDate": "2026-12-06T17:00:00+04:00",
+            "Season": "2026",
+            "IsPlayed": 0,
+            "StatsWise": []
           }
         ]
       }
     ]
   },
   "FeedTime": {
-    "UTCTime": "12/5/2026 3:08:54 PM",
-    "ISTTime": "12/5/2026 8:38:54 PM",
-    "CESTTime": "12/5/2026 4:08:54 PM"
+    "UTCTime": "12/5/2026 3:48:13 PM",
+    "ISTTime": "12/5/2026 9:18:13 PM",
+    "CESTTime": "12/5/2026 4:48:13 PM"
   }
 }
