@@ -130,6 +130,15 @@ class FeedHelpers(unittest.TestCase):
             with self.assertRaises(f1feeds.FeedError):
                 f1feeds.get_optional("https://example.invalid/x")
 
+    def test_jolpica_gets_an_identifying_user_agent(self):
+        # Cloudflare answers the shared browser agent with a 403 challenge page; a plain agent gets the JSON
+        jolp = f1feeds.user_agent_for("https://api.jolpi.ca/ergast/f1/2026/results.json?limit=100&offset=0")
+        other = f1feeds.user_agent_for("https://fantasy.formula1.com/feeds/schedule/raceday_en.json")
+        self.assertNotIn("Mozilla", jolp)
+        self.assertIn("pit-wall", jolp)
+        self.assertEqual(other, f1feeds.UA)
+        self.assertIn("Mozilla", other)
+
     def test_a_bad_saved_copy_is_fetched_again(self):
         with (
             tempfile.TemporaryDirectory() as d,
@@ -155,8 +164,96 @@ class Results(unittest.TestCase):
             "RaceTable": {"Races": [{"round": "19", "QualifyingResults": rows, "Results": [], "SprintResults": []}]}
         }
         with mock.patch.object(refresh, "jolpica_pages", return_value=[page]):
-            out = refresh.load_results([19])
+            out, stale = refresh.load_results([19])
+        self.assertFalse(stale)
         self.assertEqual([r["tla"] for r in out["quali"][19]], ["AAA", "BBB", "CCC"])
+
+    def test_an_incomplete_cache_is_refetched_while_jolpica_answers(self):
+        def page(grid):
+            row = {
+                "position": "1",
+                "positionText": "1",
+                "grid": grid,
+                "number": "1",
+                "laps": "58",
+                "Driver": {"code": "VER"},
+                "Constructor": {"constructorId": "red_bull", "name": "Red Bull"},
+            }
+            q = {
+                "position": "1",
+                "Driver": {"code": "VER"},
+                "Constructor": {"constructorId": "red_bull", "name": "Red Bull"},
+            }
+            return {
+                "RaceTable": {
+                    "Races": [{"round": "23", "Results": [row], "QualifyingResults": [q], "SprintResults": []}]
+                }
+            }
+
+        calls = []
+
+        def fake(path, n_done, reuse):
+            calls.append((path, reuse))
+            return [page(None if path == "results" and reuse else "4")]
+
+        with mock.patch.object(refresh, "jolpica_pages", fake):
+            out, stale = refresh.load_results([23])
+        self.assertEqual(calls, [("results", True), ("results", False), ("qualifying", True), ("sprint", True)])
+        self.assertEqual(out["race"][23][0]["grid"], 4)
+        self.assertFalse(stale)
+
+    def test_a_jolpica_refusal_keeps_the_previous_rounds_cache(self):
+        body = {
+            "MRData": {
+                "total": "1",
+                "RaceTable": {
+                    "Races": [
+                        {
+                            "round": "22",
+                            "Results": [
+                                {
+                                    "position": "1",
+                                    "positionText": "1",
+                                    "grid": "4",
+                                    "number": "1",
+                                    "laps": "58",
+                                    "Driver": {"code": "VER"},
+                                    "Constructor": {"constructorId": "red_bull", "name": "Red Bull"},
+                                }
+                            ],
+                        }
+                    ]
+                },
+            }
+        }
+        calls = []
+
+        def boom(*a, **k):
+            calls.append(a[0] if a else "")
+            raise f1feeds.FeedError("403")
+
+        with tempfile.TemporaryDirectory() as d:
+            cached = lambda name: os.path.join(d, name)  # noqa: E731
+            with open(cached("j_results_22_0.json"), "w", encoding="utf-8") as f:
+                json.dump(body, f)
+            with (
+                mock.patch.object(refresh, "get", boom),
+                mock.patch.object(refresh, "cached", cached),
+            ):
+                out, stale = refresh.load_results(list(range(1, 24)))
+        self.assertTrue(stale)
+        self.assertEqual(out["race"][22][0]["tla"], "VER")
+        self.assertNotIn(23, out["race"])
+        self.assertEqual(len(calls), 1)  # one refusal, then the saved pages; no second pass into the block
+
+    def test_a_jolpica_refusal_with_nothing_saved_still_stops_the_build(self):
+        with tempfile.TemporaryDirectory() as d:
+            with (
+                mock.patch.object(refresh, "get", side_effect=f1feeds.FeedError("403")),
+                mock.patch.object(refresh, "cached", lambda name: os.path.join(d, name)),
+                self.assertRaises(f1feeds.FeedError),
+            ):
+                refresh.load_results([1])
 
 
 class PlayerStats(unittest.TestCase):
@@ -821,6 +918,46 @@ class RefreshPlan(unittest.TestCase):
         self.assertIn("daily", p["2026-09-24T06:17+00:00"])
         self.assertEqual(list(p), sorted(p))
 
+    def test_a_certified_finale_leaves_a_daily_off_season_cadence(self):
+        from copy import deepcopy
+        from datetime import datetime, timezone
+
+        d = deepcopy(self.DATA)
+        d["next"] = None
+        d["schedule"][0]["certified"] = True
+        p = self.plan(datetime(2026, 9, 28, 12, tzinfo=timezone.utc), d)
+        self.assertFalse([w for w in p.values() if "certified" in w or "after the race" in w])
+        self.assertIn("off-season", p["2026-09-28T06:17+00:00"])
+
+    def test_an_uncertified_finale_is_polled_only_inside_the_window(self):
+        from copy import deepcopy
+        from datetime import datetime, timezone
+
+        d = deepcopy(self.DATA)
+        d["next"] = None
+        # 4 h after the 13:00 end: still inside the certification window
+        p = self.plan(datetime(2026, 9, 26, 17, tzinfo=timezone.utc), d)
+        self.assertTrue([w for w in p.values() if "certified" in w])
+        # the window is 12 h of slots, and the plan only keeps the last 12 h, so a day later it has stopped
+        p = self.plan(datetime(2026, 9, 27, 14, tzinfo=timezone.utc), d)
+        self.assertFalse([w for w in p.values() if "certified" in w])
+        self.assertIn("off-season", p["2026-09-27T06:17+00:00"])
+
+    def test_off_season_fallback_cron_skips_a_fresh_build(self):
+        from datetime import datetime, timezone
+
+        prev = {"next": None, "done": [23], "generated": "2026-12-07T06:20+00:00"}
+        noon = datetime(2026, 12, 7, 12, 47, tzinfo=timezone.utc)
+        self.assertTrue(refresh.fallback_not_needed(prev, noon, "schedule"))
+        self.assertFalse(refresh.fallback_not_needed(prev, noon, "workflow_dispatch"))
+        self.assertFalse(refresh.fallback_not_needed(prev, noon, "push"))
+        self.assertFalse(refresh.fallback_not_needed({**prev, "next": 23}, noon, "schedule"))
+        self.assertFalse(refresh.fallback_not_needed({**prev, "done": []}, noon, "schedule"))
+        # a day later the cron is the fallback again, in case the daily run never happened
+        later = datetime(2026, 12, 8, 6, 47, tzinfo=timezone.utc)
+        self.assertFalse(refresh.fallback_not_needed(prev, later, "schedule"))
+        self.assertFalse(refresh.fallback_not_needed({"done": [23]}, noon, "schedule"))
+
     def test_certified_race_stops_polling_and_old_entries_drop(self):
         from copy import deepcopy
         from datetime import datetime, timezone
@@ -890,6 +1027,10 @@ class Health(unittest.TestCase):
 
     def test_a_clean_weekend_has_no_problems(self):
         self.assertEqual(self.ids(self.data(), "2026-09-28T12:00:00+00:00"), {})
+
+    def test_a_jolpica_outage_is_reported_when_the_build_used_the_cache(self):
+        got = self.ids(self.data(jolpicaStale=True), "2026-09-28T12:00:00+00:00")
+        self.assertEqual(got, {"jolpica:stale": "warn"})
 
     def test_the_automatic_data_of_batches_3_and_4_is_watched(self):
         # a race block without the lap model a day after the race; a forecast without the ensemble

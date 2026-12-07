@@ -10,6 +10,7 @@ import json
 import os
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -23,6 +24,10 @@ def load_config(name):
 
 FEEDS = load_config("feeds")
 UA = FEEDS["userAgent"]
+# Jolpica's Cloudflare answers a browser User-Agent with a JS challenge (HTTP 403, an HTML "Just a moment..." page)
+# and serves the JSON to a plain identifying one. Seen from the GitHub runner and from this network on 2026-12-07,
+# which is what failed every refresh after the Abu Dhabi finale. The other feeds keep the shared browser agent.
+JOLPICA_UA = "FantasyPitWall/1.0 (+https://github.com/KyleBotho/pit-wall)"
 PAUSE = FEEDS["pauseSeconds"]
 EV_SESSION = FEEDS["evSession"]
 EV_RULES = [tuple(r) for r in FEEDS["evRules"]["list"]]
@@ -32,8 +37,16 @@ class FeedError(RuntimeError):
     """A source kept failing (outage, block or CAPTCHA). Callers stop rather than retry into a ban."""
 
 
+def user_agent_for(url):
+    """The User-Agent for one URL. Jolpica gets JOLPICA_UA; everything else gets the shared browser agent."""
+    host = urllib.parse.urlparse(url).hostname or ""
+    if host == "api.jolpi.ca" or host.endswith(".jolpi.ca"):
+        return JOLPICA_UA
+    return UA
+
+
 def _read(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": user_agent_for(url), "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8")
 
@@ -136,7 +149,11 @@ def post_json(url, payload, timeout=30):
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
-        headers={"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"},
+        headers={
+            "User-Agent": user_agent_for(url),
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+        },
     )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:

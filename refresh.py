@@ -205,19 +205,42 @@ def build_assets(feeds, done, cur_gd):
 
 
 def load_results(done):
-    """Jolpica classifications per round. Results only change when a round completes, so pages are cached per
-    number of completed rounds. A round counts as done once its race starts, before Jolpica has it, and Jolpica's
-    first upload can lack the grid (both seen 2026-09-26 at Baku), so pages missing either are refetched; until the
-    grid arrives, the qualifying order stands in for it."""
+    """Jolpica classifications per round, and whether this build had to keep a saved copy.
+
+    Results only change when a round completes, so pages are cached per number of completed rounds. A round counts
+    as done once its race starts, before Jolpica has it, and Jolpica's first upload can lack the grid (both seen
+    2026-09-26 at Baku), so pages missing either are refetched; until the grid arrives, the qualifying order stands
+    in for it. A refusal (the 403 challenge after the 2026 finale) does not abort the build when a saved copy
+    exists: the health check says so, and the fantasy points still publish."""
     results = {"race": {}, "quali": {}, "sprint": {}}
+    stale, down = False, False
+
+    def load(path, reuse):
+        nonlocal stale, down
+        if down:
+            pages = jolpica_from_cache(path, len(done))
+            if pages is None:
+                print(f"  ! Jolpica {path}: no cached copy")
+            return pages or []
+        try:
+            return jolpica_pages(path, len(done), reuse)
+        except FeedError as e:
+            pages = jolpica_from_cache(path, len(done))
+            if pages is None:
+                raise
+            print(f"  ! Jolpica {path}: {e}; using the cached copy")
+            stale, down = True, True
+            return pages
+
     for kind, key, path in (
         ("race", "Results", "results"),
         ("quali", "QualifyingResults", "qualifying"),
         ("sprint", "SprintResults", "sprint"),
     ):
-        pages = jolpica_pages(path, len(done), reuse=True)
-        if kind != "sprint" and not jolpica_complete(pages, key, done):
-            pages = jolpica_pages(path, len(done), reuse=False)
+        pages = load(path, reuse=True)
+        # a refusal already fell back once: don't ask again this run (retries into a block are how a ban starts)
+        if not down and kind != "sprint" and not jolpica_complete(pages, key, done):
+            pages = load(path, reuse=False)
         for d in pages:
             for race in d["RaceTable"]["Races"]:
                 rows = results[kind].setdefault(int(race["round"]), [])
@@ -257,7 +280,7 @@ def load_results(done):
         # the season table's rows can come out of order (R19: 1-7, 12, 13, 8, 8, 9 ...)
         rows.sort(key=lambda r: r["pos"])
         quali_gaps(rows)
-    return results
+    return results, stale
 
 
 def jolpica_complete(pages, key, done):
@@ -281,6 +304,43 @@ def jolpica_pages(path, n_done, reuse):
         pages.append(d)
         off += 100
     return pages
+
+
+def _saved_json(path):
+    try:
+        return read_json(path)
+    except (OSError, ValueError):
+        return None
+
+
+def jolpica_from_cache(path, n_done):
+    """Pages saved for one Jolpica table at this completed-round count, or the newest earlier one.
+
+    The cache key changes when a round completes, so the file for the new count does not exist yet. None when
+    nothing usable is saved: the build still stops, because there is no classification to publish."""
+    for k in range(n_done, -1, -1):
+        first = _saved_json(cached(f"j_{path}_{k}_0.json"))
+        mr = (first or {}).get("MRData") if isinstance(first, dict) else None
+        if not isinstance(mr, dict) or "total" not in mr:
+            continue
+        try:
+            total = int(mr["total"])
+        except (TypeError, ValueError):
+            continue
+        pages, off, ok = [], 0, True
+        while off < total:
+            raw = first if off == 0 else _saved_json(cached(f"j_{path}_{k}_{off}.json"))
+            page = (raw or {}).get("MRData") if isinstance(raw, dict) else None
+            if not isinstance(page, dict):
+                ok = False
+                break
+            pages.append(page)
+            off += 100
+        if ok:
+            if k != n_done:
+                print(f"  ! Jolpica {path}: cached copy is from {k} completed rounds, not {n_done}")
+            return pages
+    return None
 
 
 def lap_secs(t):
@@ -1164,6 +1224,10 @@ AFTER = {
 BEFORE_LOCK = [(60, "before lock: final projection"), (20, "before lock: last projection and prices")]
 CERTIFY_EVERY, CERTIFY_FROM, CERTIFY_UNTIL = 30, 210, 12 * 60  # minutes after the race ends
 DAILY = "06:17"  # UTC, every day: prices, odds and weather even in a quiet week
+# The workflow's own timer (refresh.yml, every 6 h at :47) is only a fallback for when the scheduler stops.
+# Once the season is over, a build younger than this already covers that day, so the timer skips and the daily
+# entry below is the cadence. A dispatch or a push still refreshes.
+OFFSEASON_FALLBACK = timedelta(hours=20)
 
 
 def refresh_plan(data, now):
@@ -1195,13 +1259,44 @@ def refresh_plan(data, now):
                     add(end + timedelta(minutes=mins), why.format(s=p["name"]))
     hh, mm = map(int, DAILY.split(":"))
     day = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    # next is None once the last race has started: the finale is still polled until its points are certified
+    # (the loop above, and only inside the 12 h window). After that, one refresh a day.
+    season_over = data.get("next") is None and bool(data.get("schedule"))
+    daily = "off-season: daily check" if season_over else "daily: prices, odds and weather"
     for k in range(-1, 11):
-        add(day + timedelta(days=k), "daily: prices, odds and weather")
+        add(day + timedelta(days=k), daily)
     plan = sorted({t: why for t, why in sorted(out, reverse=True)}.items())  # one entry per time
     return {
         "generated": now.isoformat(timespec="minutes"),
         "plan": [{"at": t.astimezone(timezone.utc).isoformat(timespec="minutes"), "why": why} for t, why in plan],
     }
+
+
+def fallback_not_needed(prev, now, event):
+    """Whether this run is the 6-hourly cron with nothing to fetch.
+
+    During a season the cron always runs (it is the fallback if the scheduler stops). Once the season is over and
+    the cached build is younger than OFFSEASON_FALLBACK, the plan's daily entry is enough."""
+    if event != "schedule" or not prev or prev.get("next") is not None or not prev.get("done"):
+        return False
+    try:
+        generated = iso(prev["generated"])
+        age = now - generated
+    except (TypeError, ValueError, KeyError):
+        return False
+    return age < OFFSEASON_FALLBACK
+
+
+def _skip_fallback():
+    print(
+        "Off-season: a build from the last day is already cached, so this 6-hourly fallback does nothing. "
+        "The daily refresh still runs."
+    )
+    path = os.environ.get("GITHUB_OUTPUT")
+    if not path:
+        return
+    with open(path, "a", encoding="utf-8") as f:
+        f.write("skipped=true\n")
 
 
 # ---------------------------------------------------------------- main
@@ -1221,7 +1316,7 @@ def collect(prev=None):
     assets = build_assets(feeds, done, nxt or done[-1])
 
     print("Jolpica results…")
-    results = load_results(done)
+    results, jolpica_stale = load_results(done)
 
     print("Player stats (per-round scoring events)…")
     ev_names, track_stats, live = load_playerstats(assets, done, feeds, feed_times, live_gd, results)
@@ -1262,6 +1357,7 @@ def collect(prev=None):
         "elite": elite,
         "live": live,
         "results": {k: {str(r): v for r, v in sorted(rs.items())} for k, rs in results.items()},
+        "jolpicaStale": jolpica_stale,
         **ext,
     }
     data["wxLock"] = load_wx_lock()  # before the freeze: the raincal challenger reads it
@@ -1285,6 +1381,13 @@ def main():
     ap.add_argument("--out", default=BUILD, help="output folder")
     args = ap.parse_args()
     os.makedirs(CACHE, exist_ok=True)
+    if not args.offline and fallback_not_needed(
+        read_json(cached("data.json")) if os.path.exists(cached("data.json")) else None,
+        datetime.now(timezone.utc),
+        os.environ.get("GITHUB_EVENT_NAME"),
+    ):
+        _skip_fallback()
+        return
     if args.offline:
         data = read_json(args.data)
         data["cfg"] = CFG  # the page and engine always use the current config
