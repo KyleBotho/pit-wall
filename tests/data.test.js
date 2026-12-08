@@ -15,8 +15,9 @@ test("the price rule reproduces this season's price changes", opt, () => {
     for (let k = 0; k < h.length; k++) {
       // rounds the asset raced (inactive assets keep their price)
       if (!h[k] || !h[k].active) continue;
-      // the current price is the next round's, unless F1 hasn't published that yet (right after a race)
-      const next = k + 1 < h.length ? h[k + 1] : D.pricesPending ? null : { price: a.price };
+      // the current price is the next round's, unless F1 hasn't published that yet (right after a race).
+      // Once the season is over there is no next round: the listed price is this round's, not a change to test.
+      const next = k + 1 < h.length ? h[k + 1] : !D.next || D.pricesPending ? null : { price: a.price };
       if (!next) continue;
       // the rule as the page applies it: the races among the last three rounds (Engine.priceBase)
       const { sum2, n: races } = E.priceBase(
@@ -30,7 +31,7 @@ test("the price rule reproduces this season's price changes", opt, () => {
     }
   }
   assert.ok(n > 50, `enough price changes to test (${n})`);
-  assert.ok(ok / n >= 0.99, `rule matches ${ok}/${n} real changes`); // 493/495 after R15
+  assert.ok(ok / n >= 0.99, `rule matches ${ok}/${n} real changes`); // 724/726 after the 2026 finale; the two misses are R8
 });
 
 function lineMismatches(data) {

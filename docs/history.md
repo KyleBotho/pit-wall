@@ -5,6 +5,10 @@ Moved out of CLAUDE.md on 2026-09-26 so the handover stays short. Everything her
 commit hashes and backtest numbers are as of then).
 
 ## Recently finished (from CLAUDE.md's Open items)
+- [x] 2026-12-08, run 629 fetched R23 and built the page (off-season daily plan) but the tests stopped the deploy.
+      The price rule was 729/759: the last round's listed price is that round's own price once there is no next
+      race (all 37 cards), so it is not a change. Leaving it out: 724/726, the same two R8 misses as before
+      (Gasly, Lawson). The presim checks need a coming race; they skip when the season is over.
 - [x] 2026-12-07, refresh failed on every run after the Abu Dhabi finale (workflow runs 602-627). Jolpica's
       Cloudflare answers the shared browser User-Agent with a 403 challenge page ("Just a moment...") and serves the
       JSON to a plain identifying agent. Confirmed the same day: `api.jolpi.ca/ergast/f1/2026/results.json` returns
