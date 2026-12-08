@@ -29,6 +29,14 @@ def problems(data, now):
     """[(id, level, message)] for conditions that are wrong right now. level: "error" (the site shows wrong or
     missing numbers) or "warn" (worth a look)."""
     out = []
+    if data.get("jolpicaStale"):
+        out.append(
+            (
+                "jolpica:stale",
+                "warn",
+                "Jolpica didn't answer; this build is using the last saved classifications.",
+            )
+        )
     sched = {g["gd"]: g for g in data.get("schedule") or []}
     done, nxt = data.get("done") or [], data.get("next")
     res = data.get("results") or {}

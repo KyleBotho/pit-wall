@@ -5,6 +5,18 @@ Moved out of CLAUDE.md on 2026-09-26 so the handover stays short. Everything her
 commit hashes and backtest numbers are as of then).
 
 ## Recently finished (from CLAUDE.md's Open items)
+- [x] 2026-12-07, refresh failed on every run after the Abu Dhabi finale (workflow runs 602-627). Jolpica's
+      Cloudflare answers the shared browser User-Agent with a 403 challenge page ("Just a moment...") and serves the
+      JSON to a plain identifying agent. Confirmed the same day: `api.jolpi.ca/ergast/f1/2026/results.json` returns
+      the full season (506 rows, R23 Abu Dhabi, grids filled) with `FantasyPitWall/1.0`, and fantasy's R23
+      MatchStatus is 4 (certified). The 30-minute dispatches were the pre-race plan's certification window (every
+      30 min from 3.5 h to 12 h after the race); each run died on the 403 before it could see the certification and
+      publish a quieter plan. The window itself ended 03:00 UTC on 7 Dec; the daily entry and the 6-hourly cron
+      then kept failing on the same 403. Fix: Jolpica requests use the identifying agent (other feeds keep the
+      browser one); a Jolpica refusal uses the last saved pages and health warns `jolpica:stale`, and still stops
+      the build when nothing is saved; a certified finale (or one past the 12 h window) plans one daily check; the
+      6-hourly cron skips off-season while the cached build is under 20 h old. In-season polling is unchanged.
+      No Supabase change: the deployed function already follows the plan the next successful build publishes.
 - [x] 2026-10-12, why Monza (R13) and Sepang (R16) were missed. Level: neither is forecastable from pre-lock data
       (straights share of the practice lap, speed + straights -0.056 +/- 0.043 vs the speed rule; Sepang a damp race,
       3.4 stops a driver, two safety cars; rain 2023-2025 no effect, -0.02 +/- 0.12). Fixable: cars starting 6+ slots

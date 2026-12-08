@@ -5,7 +5,10 @@ Moved out of CLAUDE.md on 2026-10-19. The rules from this page are also in CLAUD
 - `fantasy.formula1.com/feeds/...`: `schedule/raceday_en.json`, `drivers/{gameday}_en.json` (prices, points, ownership),
   `popup/playerstats_{PlayerId}.json` (per-race scoring events). No CORS — only server-side fetches work.
 - Jolpica `api.jolpi.ca/ergast/f1/2026/{results,qualifying,sprint}.json` (qualifying Q1-Q3 times -> `gap` % per
-  driver), `/2026.json` (circuit ids, coordinates) and past seasons (priors.py).
+  driver), `/2026.json` (circuit ids, coordinates) and past seasons (priors.py). Its Cloudflare answers the shared
+  browser User-Agent with a 403 challenge page ("Just a moment...") and serves the JSON to a plain identifying one
+  (`f1feeds.JOLPICA_UA`); the other feeds keep the browser agent. A Jolpica failure uses the last saved pages and is
+  a health warning (`jolpica:stale`). It does not abort the build when those pages exist.
 - OpenF1 per race: `race_control` (SC/VSC/red, grid penalties, incidents), `weather` (rain), `pit`, `stints`, `starting_grid`, `laps`
   (race pace), `session_result` (qualifying order once run). `overtakes` exists for 2023-2025 only.
 - Polymarket `gamma-api.polymarket.com/events?tag_slug=f1` (keyless: every weekend market with bid / ask / last)

@@ -4,6 +4,8 @@ on:
   # Refreshes are started when new data is due by the Supabase function "refresh" (the plan refresh.py publishes:
   # after each session, before lock, until the race's points are certified, daily) and by admins' Refresh now.
   # This timer is only the fallback if that stops (it's at :47, away from the plan's :17 daily run).
+  # Once the season is over, refresh.py skips this timer while the cached build is still from the last day;
+  # the plan's daily run is the off-season cadence. A dispatch or a push still refreshes.
   schedule:
     - cron: "47 */6 * * *"
   workflow_dispatch: # started by the refresh function, or by hand from the Actions tab
@@ -27,6 +29,7 @@ jobs:
     outputs:
       history: ${{ steps.history.outcome == 'success' }}
       health: ${{ steps.health.outputs.json }}
+      skipped: ${{ steps.fetch.outputs.skipped }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -49,26 +52,31 @@ jobs:
           path: cache
           key: f1-cache-${{ github.run_id }}
           restore-keys: f1-cache-
-      - run: python refresh.py
+      - id: fetch
+        run: python refresh.py
       # FastF1's lap records of each finished round (history/<season>/telemetry/laps, the independent cross-check of
       # OpenF1's laps: laps.py audit): only sessions not archived yet, paced, never while a session is live. A stop
       # (live session, not published yet) never fails the build; the next run picks it up.
       - name: Lap archive (FastF1)
+        if: steps.fetch.outputs.skipped != 'true'
         timeout-minutes: 15
         continue-on-error: true
         run: python telemetry.py laps --max 6 || echo "::warning::telemetry.py stopped; the next run continues"
       # the build's health checks (health.py), for the health job's issue
       - id: health
+        if: steps.fetch.outputs.skipped != 'true'
         run: echo "json=$(jq -c . build/health.json)" >> "$GITHUB_OUTPUT"
       # Free Supabase projects (Google sign-in, synced settings) pause after ~1 week idle: a tiny query each run.
       # The key is the public publishable one (it's in the page too). Never fails the build.
       - name: Keep the sign-in database awake
+        if: steps.fetch.outputs.skipped != 'true'
         run: |
           curl -sf -X POST "https://tfljgylwpkpammzsapin.supabase.co/rest/v1/rpc/ping" \
             -H "apikey: sb_publishable_5XxT7rr5X-XS1HyduNK1qQ_TfoP2PLV" -H "Content-Type: application/json" -d '{}' \
             || echo "::warning::Supabase ping failed"
       # the season archive, for the history job to commit (before the tests, so a failure never loses archived data)
       - id: history
+        if: steps.fetch.outputs.skipped != 'true'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: history
@@ -77,10 +85,12 @@ jobs:
       # The tests gate the deploy: engine and optimiser, the price rule and scoring lines against this season's data,
       # saved-settings migrations, the build.
       - name: Tests
+        if: steps.fetch.outputs.skipped != 'true'
         run: |
           node --test
           python -m unittest discover tests
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: steps.fetch.outputs.skipped != 'true'
         with:
           path: build
           retention-days: 1 # the action's default too; deploy reads it minutes later
@@ -89,7 +99,7 @@ jobs:
   # Pushes made with GITHUB_TOKEN don't trigger another run.
   history:
     needs: refresh
-    if: ${{ !cancelled() && needs.refresh.outputs.history == 'true' }}
+    if: ${{ !cancelled() && needs.refresh.outputs.history == 'true' && needs.refresh.outputs.skipped != 'true' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -115,7 +125,7 @@ jobs:
   # email to the repo's watchers) when something new is, closed when all is clear. Runs even if the tests failed.
   health:
     needs: refresh
-    if: ${{ !cancelled() && needs.refresh.outputs.health != '' }}
+    if: ${{ !cancelled() && needs.refresh.outputs.health != '' && needs.refresh.outputs.skipped != 'true' }}
     runs-on: ubuntu-latest
     permissions:
       issues: write
@@ -151,6 +161,7 @@ jobs:
 
   deploy:
     needs: refresh
+    if: ${{ needs.refresh.result == 'success' && needs.refresh.outputs.skipped != 'true' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

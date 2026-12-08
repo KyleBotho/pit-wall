@@ -115,12 +115,14 @@ Moved out of CLAUDE.md on 2026-10-19. What each file and folder does.
   Commits `history/`, then runs the tests (they gate the deploy). A separate `check` job (pushes only) runs lint,
   formatting, types and ruff, so style never blocks a price refresh.
 - Data refresh (live 2026-09-26): `refresh.py refresh_plan` writes `build/refresh-plan.json` (due times after
-  each session, before lock, until the race's points are certified, daily). Supabase function `refresh`
+  each session, before lock, until the race's points are certified, daily; once the season is over and the finale
+  is certified, or its 12 h window has passed, that drops to one daily check). Supabase function `refresh`
   (`supabase/functions/refresh/index.ts`, Verify JWT off, secret `GITHUB_DISPATCH_TOKEN` = fine-grained token,
   pit-wall only, Actions read/write; made 2026-09-26 with 90 days: EXPIRES Fri 2026-12-25, after the season's last
   race; the admin panel shows its expiry and warns 3 weeks ahead) starts refresh.yml when an entry falls due; pg_cron calls it every 5 min
   (setup.sql). Settings > Admin > Data refresh (`web/js/refresh-view.js`) shows status and has Refresh now (admins,
-  10 min apart). refresh.yml's own timer is only a 6-hourly fallback.
+  10 min apart). refresh.yml's own timer is only a 6-hourly fallback; once the season is over and the cached build
+  is under 20 h old, that timer skips (`fallback_not_needed`) and the daily check is the cadence.
 - `history/2026/` — the season archive, saved as it happens: `players/gdNN.json` raw player feed per finished round
   (read back instead of refetched; the latest round is refetched for late corrections), `playerstats/<id>.json`
   latest per-asset scoring events, `projections/gdNN.json` our default-settings projection, rewritten until lock and
