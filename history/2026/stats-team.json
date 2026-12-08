@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:12Z",
+ "generated": "2026-12-08T15:46Z",
  "rounds": [
   1,
   2,
@@ -22,16 +22,17 @@
   19,
   20,
   21,
-  22
+  22,
+  23
  ],
  "sims": 3000,
  "top": {
-  "at": 22,
+  "at": 23,
   "total": {
-   "1": 6454,
-   "10": 6348.3,
-   "100": 6256.4,
-   "500": 6161.1
+   "1": 6777,
+   "10": 6645.7,
+   "100": 6542.1,
+   "500": 6445.8
   },
   "perRound": {
    "1": {
@@ -131,6 +132,11 @@
     "10": 6348.3,
     "100": 6256.4,
     "gd": 22
+   },
+   {
+    "10": 6645.7,
+    "100": 6542.1,
+    "gd": 23
    }
   ]
  },
@@ -138,7 +144,7 @@
   {
    "name": "points-consensus",
    "src": "model",
-   "total": 5494,
+   "total": 5779,
    "rows": [
     {
      "gd": 1,
@@ -689,6 +695,31 @@
      "xPts": 226.6,
      "pts": 254,
      "total": 5494
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "HAD",
+      "FER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 127.5,
+     "cost": 125.7,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 214.7,
+     "pts": 285,
+     "total": 5779
     }
    ],
    "chipsLeft": [],
@@ -698,7 +729,7 @@
   {
    "name": "points-early",
    "src": "model",
-   "total": 5429,
+   "total": 5714,
    "rows": [
     {
      "gd": 1,
@@ -1249,20 +1280,45 @@
      "xPts": 226.6,
      "pts": 254,
      "total": 5429
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "HAD",
+      "FER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 125.8,
+     "cost": 125.7,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 214.7,
+     "pts": 285,
+     "total": 5714
     }
    ],
    "chipsLeft": [
     "wildcard"
    ],
    "inHand": {
-    "wildcard": 0.6
+    "wildcard": 0
    },
    "reached": null
   },
   {
    "name": "points-ev",
    "src": "model",
-   "total": 5401,
+   "total": 5686,
    "rows": [
     {
      "gd": 1,
@@ -1813,6 +1869,31 @@
      "xPts": 226.6,
      "pts": 254,
      "total": 5401
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "HAD",
+      "FER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 125.8,
+     "cost": 125.7,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 214.7,
+     "pts": 285,
+     "total": 5686
     }
    ],
    "chipsLeft": [],
@@ -1822,7 +1903,7 @@
   {
    "name": "points-none",
    "src": "model",
-   "total": 5164,
+   "total": 5452,
    "rows": [
     {
      "gd": 1,
@@ -2373,6 +2454,31 @@
      "xPts": 235.1,
      "pts": 263,
      "total": 5164
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "VER",
+      "HAD",
+      "BOR",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 129.8,
+     "cost": 129.6,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 225.4,
+     "pts": 288,
+     "total": 5452
     }
    ],
    "chipsLeft": [
@@ -2384,19 +2490,19 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 0.7,
-    "limitless": 72.5,
-    "x3": 43.5,
-    "noneg": 33.3,
-    "autopilot": 4.5,
-    "finalfix": 3.6
+    "wildcard": 0,
+    "limitless": 0,
+    "x3": 0,
+    "noneg": 0,
+    "autopilot": 0,
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "budget-consensus",
    "src": "model",
-   "total": 5642,
+   "total": 5969,
    "rows": [
     {
      "gd": 1,
@@ -2947,6 +3053,31 @@
      "xPts": 238.8,
      "pts": 256,
      "total": 5642
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141.4,
+     "cost": 141.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 235.3,
+     "pts": 327,
+     "total": 5969
     }
    ],
    "chipsLeft": [],
@@ -2956,7 +3087,7 @@
   {
    "name": "budget-early",
    "src": "model",
-   "total": 5878,
+   "total": 6195,
    "rows": [
     {
      "gd": 1,
@@ -3507,6 +3638,31 @@
      "xPts": 242.3,
      "pts": 266,
      "total": 5878
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 3,
+     "penalty": 10,
+     "budget": 141.4,
+     "cost": 141.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 225.3,
+     "pts": 317,
+     "total": 6195
     }
    ],
    "chipsLeft": [],
@@ -3516,7 +3672,7 @@
   {
    "name": "budget-ev",
    "src": "model",
-   "total": 5778,
+   "total": 6095,
    "rows": [
     {
      "gd": 1,
@@ -4067,6 +4223,31 @@
      "xPts": 242.3,
      "pts": 266,
      "total": 5778
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 3,
+     "penalty": 10,
+     "budget": 141.4,
+     "cost": 141.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 225.3,
+     "pts": 317,
+     "total": 6095
     }
    ],
    "chipsLeft": [],
@@ -4076,7 +4257,7 @@
   {
    "name": "budget-none",
    "src": "model",
-   "total": 5558,
+   "total": 5891,
    "rows": [
     {
      "gd": 1,
@@ -4627,6 +4808,31 @@
      "xPts": 238.8,
      "pts": 256,
      "total": 5558
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "VER",
+      "BEA",
+      "ANT",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141,
+     "cost": 138.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 233.4,
+     "pts": 333,
+     "total": 5891
     }
    ],
    "chipsLeft": [
@@ -4638,19 +4844,19 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 1.8,
-    "limitless": 48.1,
-    "x3": 52.6,
-    "noneg": 32.7,
-    "autopilot": 7.8,
-    "finalfix": 2
+    "wildcard": 0,
+    "limitless": 0,
+    "x3": 0,
+    "noneg": 0,
+    "autopilot": 0,
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "budget-r8-consensus",
    "src": "model",
-   "total": 5420,
+   "total": 5720,
    "rows": [
     {
      "gd": 1,
@@ -5201,6 +5407,31 @@
      "xPts": 232.1,
      "pts": 270,
      "total": 5420
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "PER",
+      "VER",
+      "ANT",
+      "CAM",
+      "FER",
+      "MER"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 132,
+     "cost": 131.8,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 217.8,
+     "pts": 300,
+     "total": 5720
     }
    ],
    "chipsLeft": [],
@@ -5210,7 +5441,7 @@
   {
    "name": "budget-r8-early",
    "src": "model",
-   "total": 5729,
+   "total": 6038,
    "rows": [
     {
      "gd": 1,
@@ -5761,20 +5992,45 @@
      "xPts": 239.8,
      "pts": 259,
      "total": 5729
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "GAS",
+      "HUL",
+      "VER",
+      "BEA",
+      "HAD",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 138.4,
+     "cost": 136.4,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 230.2,
+     "pts": 309,
+     "total": 6038
     }
    ],
    "chipsLeft": [
     "finalfix"
    ],
    "inHand": {
-    "finalfix": 2
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "budget-r8-ev",
    "src": "model",
-   "total": 5786,
+   "total": 6089,
    "rows": [
     {
      "gd": 1,
@@ -6325,6 +6581,31 @@
      "xPts": 239.1,
      "pts": 287,
      "total": 5786
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "PER",
+      "VER",
+      "PIA",
+      "HAD",
+      "CAM",
+      "FER",
+      "MER"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141.2,
+     "cost": 140.6,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 228.7,
+     "pts": 303,
+     "total": 6089
     }
    ],
    "chipsLeft": [],
@@ -6334,7 +6615,7 @@
   {
    "name": "budget-r8-none",
    "src": "model",
-   "total": 5493,
+   "total": 5825,
    "rows": [
     {
      "gd": 1,
@@ -6885,6 +7166,31 @@
      "xPts": 233.4,
      "pts": 262,
      "total": 5493
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "VER",
+      "PIA",
+      "BEA",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 134.7,
+     "cost": 133.2,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 229.2,
+     "pts": 332,
+     "total": 5825
     }
    ],
    "chipsLeft": [
@@ -6896,19 +7202,19 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 0.6,
-    "limitless": 57.2,
-    "x3": 52.8,
-    "noneg": 33.2,
-    "autopilot": 7.9,
-    "finalfix": 3
+    "wildcard": 0,
+    "limitless": 0,
+    "x3": 0,
+    "noneg": 0,
+    "autopilot": 0,
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "budget-4A-consensus",
    "src": "model",
-   "total": 5642,
+   "total": 5969,
    "rows": [
     {
      "gd": 1,
@@ -7459,6 +7765,31 @@
      "xPts": 238.8,
      "pts": 256,
      "total": 5642
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141.4,
+     "cost": 141.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 235.3,
+     "pts": 327,
+     "total": 5969
     }
    ],
    "chipsLeft": [],
@@ -7468,7 +7799,7 @@
   {
    "name": "budget-4A-early",
    "src": "model",
-   "total": 5878,
+   "total": 6195,
    "rows": [
     {
      "gd": 1,
@@ -8019,6 +8350,31 @@
      "xPts": 242.3,
      "pts": 266,
      "total": 5878
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 3,
+     "penalty": 10,
+     "budget": 141.4,
+     "cost": 141.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 225.3,
+     "pts": 317,
+     "total": 6195
     }
    ],
    "chipsLeft": [],
@@ -8028,7 +8384,7 @@
   {
    "name": "budget-4A-ev",
    "src": "model",
-   "total": 5778,
+   "total": 6095,
    "rows": [
     {
      "gd": 1,
@@ -8579,6 +8935,31 @@
      "xPts": 242.3,
      "pts": 266,
      "total": 5778
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 3,
+     "penalty": 10,
+     "budget": 141.4,
+     "cost": 141.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 225.3,
+     "pts": 317,
+     "total": 6095
     }
    ],
    "chipsLeft": [],
@@ -8588,7 +8969,7 @@
   {
    "name": "budget-4A-none",
    "src": "model",
-   "total": 5558,
+   "total": 5891,
    "rows": [
     {
      "gd": 1,
@@ -9139,6 +9520,31 @@
      "xPts": 238.8,
      "pts": 256,
      "total": 5558
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "VER",
+      "BEA",
+      "ANT",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141,
+     "cost": 138.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 233.4,
+     "pts": 333,
+     "total": 5891
     }
    ],
    "chipsLeft": [
@@ -9150,19 +9556,19 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 1.8,
-    "limitless": 48.1,
-    "x3": 52.6,
-    "noneg": 32.7,
-    "autopilot": 7.8,
-    "finalfix": 2
+    "wildcard": 0,
+    "limitless": 0,
+    "x3": 0,
+    "noneg": 0,
+    "autopilot": 0,
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "budget-3A-consensus",
    "src": "model",
-   "total": 5669,
+   "total": 5978,
    "rows": [
     {
      "gd": 1,
@@ -9713,6 +10119,31 @@
      "xPts": 239.8,
      "pts": 259,
      "total": 5669
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "GAS",
+      "HUL",
+      "VER",
+      "BEA",
+      "HAD",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 138.4,
+     "cost": 136.4,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 230.2,
+     "pts": 309,
+     "total": 5978
     }
    ],
    "chipsLeft": [],
@@ -9722,7 +10153,7 @@
   {
    "name": "budget-3A-early",
    "src": "model",
-   "total": 5921,
+   "total": 6254,
    "rows": [
     {
      "gd": 1,
@@ -10273,6 +10704,31 @@
      "xPts": 240,
      "pts": 266,
      "total": 5921
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 142.2,
+     "cost": 142.1,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 235.6,
+     "pts": 333,
+     "total": 6254
     }
    ],
    "chipsLeft": [],
@@ -10282,7 +10738,7 @@
   {
    "name": "budget-3A-ev",
    "src": "model",
-   "total": 5821,
+   "total": 6154,
    "rows": [
     {
      "gd": 1,
@@ -10833,6 +11289,31 @@
      "xPts": 240,
      "pts": 266,
      "total": 5821
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "HUL",
+      "VER",
+      "BEA",
+      "ANT",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 142.2,
+     "cost": 142.1,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 235.6,
+     "pts": 333,
+     "total": 6154
     }
    ],
    "chipsLeft": [],
@@ -10842,7 +11323,7 @@
   {
    "name": "budget-3A-none",
    "src": "model",
-   "total": 5558,
+   "total": 5891,
    "rows": [
     {
      "gd": 1,
@@ -11393,6 +11874,31 @@
      "xPts": 237.7,
      "pts": 256,
      "total": 5558
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "VER",
+      "BEA",
+      "ANT",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141,
+     "cost": 138.1,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 233.4,
+     "pts": 333,
+     "total": 5891
     }
    ],
    "chipsLeft": [
@@ -11404,19 +11910,19 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 1.7,
-    "limitless": 49.1,
-    "x3": 52.6,
-    "noneg": 32.7,
-    "autopilot": 7.8,
-    "finalfix": 2
+    "wildcard": 0,
+    "limitless": 0,
+    "x3": 0,
+    "noneg": 0,
+    "autopilot": 0,
+    "finalfix": 0
    },
    "reached": 18
   },
   {
    "name": "naive:points-early",
    "src": "naive",
-   "total": 5391,
+   "total": 5581,
    "rows": [
     {
      "gd": 1,
@@ -11967,6 +12473,31 @@
      "xPts": 242.9,
      "pts": 220,
      "total": 5391
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "GAS",
+      "SAI",
+      "BEA",
+      "BOR",
+      "ANT",
+      "FER",
+      "MER"
+     ],
+     "boost": "ANT",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 122.6,
+     "cost": 122.5,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 243.4,
+     "pts": 190,
+     "total": 5581
     }
    ],
    "chipsLeft": [
@@ -11976,15 +12507,15 @@
    ],
    "inHand": {
     "wildcard": 0,
-    "autopilot": 2.4,
-    "finalfix": 0.1
+    "autopilot": 0,
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "naive:points-ev",
    "src": "naive",
-   "total": 5302,
+   "total": 5528,
    "rows": [
     {
      "gd": 1,
@@ -12535,20 +13066,41 @@
      "xPts": 327.7,
      "pts": 311,
      "total": 5302
+    },
+    {
+     "gd": 23,
+     "chip": "x3",
+     "team": [
+      "ALO",
+      "PER",
+      "HAD",
+      "BOR",
+      "ANT",
+      "FER",
+      "MER"
+     ],
+     "boost": "HAD",
+     "x3": "ANT",
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 123.2,
+     "cost": 122.8,
+     "struct": "1D2C",
+     "valW": 0,
+     "xPts": 295.3,
+     "pts": 226,
+     "total": 5528
     }
    ],
-   "chipsLeft": [
-    "x3"
-   ],
-   "inHand": {
-    "x3": 50.8
-   },
+   "chipsLeft": [],
+   "inHand": {},
    "reached": null
   },
   {
    "name": "naive:budget-early",
    "src": "naive",
-   "total": 5631,
+   "total": 5852,
    "rows": [
     {
      "gd": 1,
@@ -13099,20 +13651,45 @@
      "xPts": 262.2,
      "pts": 263,
      "total": 5631
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "HAM",
+      "LAW",
+      "PER",
+      "BEA",
+      "ANT",
+      "FER",
+      "MER"
+     ],
+     "boost": "ANT",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 137.8,
+     "cost": 137.3,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 262.4,
+     "pts": 221,
+     "total": 5852
     }
    ],
    "chipsLeft": [
     "finalfix"
    ],
    "inHand": {
-    "finalfix": 0.5
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "naive:budget-ev",
    "src": "naive",
-   "total": 5748,
+   "total": 6016,
    "rows": [
     {
      "gd": 1,
@@ -13663,20 +14240,41 @@
      "xPts": 263.8,
      "pts": 259,
      "total": 5748
+    },
+    {
+     "gd": 23,
+     "chip": "wildcard",
+     "team": [
+      "GAS",
+      "PER",
+      "VER",
+      "BEA",
+      "ANT",
+      "FER",
+      "MER"
+     ],
+     "boost": "ANT",
+     "x3": null,
+     "ff": null,
+     "transfers": 0,
+     "penalty": 0,
+     "budget": 139,
+     "cost": 139,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 263.8,
+     "pts": 268,
+     "total": 6016
     }
    ],
-   "chipsLeft": [
-    "wildcard"
-   ],
-   "inHand": {
-    "wildcard": 0.8
-   },
+   "chipsLeft": [],
+   "inHand": {},
    "reached": null
   },
   {
    "name": "meta/budget-early",
    "src": "model",
-   "total": 5802,
+   "total": 6135,
    "rows": [
     {
      "gd": 1,
@@ -14227,6 +14825,31 @@
      "xPts": 237.2,
      "pts": 266,
      "total": 5802
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "VER",
+      "BEA",
+      "ANT",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 138.2,
+     "cost": 138.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 233.4,
+     "pts": 333,
+     "total": 6135
     }
    ],
    "chipsLeft": [
@@ -14234,15 +14857,15 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 0.4,
-    "finalfix": 1.8
+    "wildcard": 0,
+    "finalfix": 0
    },
    "reached": null
   },
   {
    "name": "meta-alt/budget-early",
    "src": "model",
-   "total": 5752,
+   "total": 6081,
    "rows": [
     {
      "gd": 1,
@@ -14793,20 +15416,45 @@
      "xPts": 236.8,
      "pts": 267,
      "total": 5752
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "ALB",
+      "PER",
+      "VER",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 137.6,
+     "cost": 136.9,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 231,
+     "pts": 329,
+     "total": 6081
     }
    ],
    "chipsLeft": [
     "wildcard"
    ],
    "inHand": {
-    "wildcard": 0.6
+    "wildcard": 0
    },
    "reached": null
   },
   {
    "name": "oracle:points-hindsight",
    "src": "oracle",
-   "total": 7685,
+   "total": 8011,
    "rows": [
     {
      "gd": 1,
@@ -15337,26 +15985,51 @@
      "gd": 22,
      "chip": null,
      "team": [
-      "PER",
-      "SAI",
       "PIA",
+      "HAD",
       "BOR",
       "ANT",
+      "CAM",
       "MCL",
       "MER"
      ],
      "boost": "ANT",
      "x3": null,
      "ff": null,
-     "transfers": 2,
-     "penalty": 0,
+     "transfers": 3,
+     "penalty": 10,
      "budget": 148.7,
-     "cost": 136.5,
+     "cost": 146.6,
      "struct": "2D2C",
      "valW": 0,
-     "xPts": 302,
-     "pts": 302,
-     "total": 7685
+     "xPts": 301,
+     "pts": 301,
+     "total": 7684
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "VER",
+      "PIA",
+      "BEA",
+      "HAD",
+      "CAM",
+      "MCL",
+      "MER"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 149.8,
+     "cost": 146.8,
+     "struct": "2D2C",
+     "valW": 0,
+     "xPts": 327,
+     "pts": 327,
+     "total": 8011
     }
    ],
    "chipsLeft": [
@@ -15370,7 +16043,7 @@
   {
    "name": "oracle:budget-half-hindsight",
    "src": "oracle",
-   "total": 7702,
+   "total": 8025,
    "rows": [
     {
      "gd": 1,
@@ -15921,6 +16594,31 @@
      "xPts": 310,
      "pts": 309,
      "total": 7702
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "SAI",
+      "VER",
+      "PIA",
+      "BEA",
+      "HAD",
+      "MCL",
+      "MER"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 152.8,
+     "cost": 151.2,
+     "struct": "2D2C",
+     "valW": 0.5,
+     "xPts": 323,
+     "pts": 323,
+     "total": 8025
     }
    ],
    "chipsLeft": [
@@ -15934,7 +16632,7 @@
   {
    "name": "oracle:budget-hindsight",
    "src": "oracle",
-   "total": 7756,
+   "total": 8105,
    "rows": [
     {
      "gd": 1,
@@ -16485,6 +17183,31 @@
      "xPts": 318.2,
      "pts": 317,
      "total": 7756
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "PER",
+      "STR",
+      "VER",
+      "PIA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 155.2,
+     "cost": 154.8,
+     "struct": "3D2C",
+     "valW": 1,
+     "xPts": 349,
+     "pts": 349,
+     "total": 8105
     }
    ],
    "chipsLeft": [
@@ -16498,7 +17221,7 @@
   {
    "name": "oracle:budget-2-hindsight",
    "src": "oracle",
-   "total": 7722,
+   "total": 8070,
    "rows": [
     {
      "gd": 1,
@@ -17030,9 +17753,9 @@
      "chip": null,
      "team": [
       "BOT",
-      "RUS",
+      "PER",
+      "VER",
       "PIA",
-      "COL",
       "ANT",
       "MCL",
       "MER"
@@ -17043,12 +17766,37 @@
      "transfers": 2,
      "penalty": 0,
      "budget": 157.2,
-     "cost": 155.8,
+     "cost": 153.5,
      "struct": "3D2C",
      "valW": 2,
-     "xPts": 325.2,
-     "pts": 322,
-     "total": 7722
+     "xPts": 319.4,
+     "pts": 317,
+     "total": 7717
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "PER",
+      "VER",
+      "PIA",
+      "BEA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 158.4,
+     "cost": 156.8,
+     "struct": "3D2C",
+     "valW": 2,
+     "xPts": 353,
+     "pts": 353,
+     "total": 8070
     }
    ],
    "chipsLeft": [
@@ -17062,7 +17810,7 @@
   {
    "name": "oracle:2D1C/budget-hindsight",
    "src": "oracle",
-   "total": 7178,
+   "total": 7374,
    "rows": [
     {
      "gd": 1,
@@ -17141,62 +17889,37 @@
     },
     {
      "gd": 4,
-     "chip": "limitless",
+     "chip": null,
      "team": [
       "NOR",
-      "RUS",
-      "VER",
-      "PIA",
+      "OCO",
+      "PER",
+      "COL",
       "ANT",
       "MCL",
-      "MER"
+      "CAD"
      ],
      "boost": "NOR",
      "x3": null,
      "ff": null,
-     "transfers": 6,
-     "penalty": 0,
+     "transfers": 4,
+     "penalty": 10,
      "budget": 109.9,
-     "cost": 190.5,
-     "struct": "5D2C",
+     "cost": 107.9,
+     "struct": "2D1C",
      "valW": 1,
-     "xPts": 499,
-     "pts": 499,
-     "total": 1457
+     "xPts": 375.1,
+     "pts": 320,
+     "total": 1278
     },
     {
      "gd": 5,
-     "chip": "wildcard",
+     "chip": "noneg",
      "team": [
       "BOT",
       "HAM",
       "LAW",
       "COL",
-      "ANT",
-      "ALP",
-      "FER"
-     ],
-     "boost": "ANT",
-     "x3": null,
-     "ff": null,
-     "transfers": 3,
-     "penalty": 0,
-     "budget": 113.2,
-     "cost": 107.5,
-     "struct": "2D1C",
-     "valW": 1,
-     "xPts": 382.4,
-     "pts": 341,
-     "total": 1798
-    },
-    {
-     "gd": 6,
-     "chip": null,
-     "team": [
-      "HAM",
-      "LAW",
-      "COL",
-      "LIN",
       "ANT",
       "MER",
       "RBS"
@@ -17204,15 +17927,40 @@
      "boost": "ANT",
      "x3": null,
      "ff": null,
-     "transfers": 3,
-     "penalty": 10,
-     "budget": 115.5,
-     "cost": 111.5,
+     "transfers": 5,
+     "penalty": 30,
+     "budget": 112.8,
+     "cost": 107.3,
      "struct": "2D1C",
      "valW": 1,
-     "xPts": 304.9,
-     "pts": 276,
-     "total": 2074
+     "xPts": 379.4,
+     "pts": 338,
+     "total": 1616
+    },
+    {
+     "gd": 6,
+     "chip": null,
+     "team": [
+      "HAM",
+      "LAW",
+      "OCO",
+      "COL",
+      "ANT",
+      "MER",
+      "RBS"
+     ],
+     "boost": "ANT",
+     "x3": null,
+     "ff": null,
+     "transfers": 1,
+     "penalty": 0,
+     "budget": 115.1,
+     "cost": 115,
+     "struct": "2D1C",
+     "valW": 1,
+     "xPts": 319.5,
+     "pts": 277,
+     "total": 1893
     },
     {
      "gd": 7,
@@ -17230,14 +17978,14 @@
      "x3": null,
      "ff": null,
      "transfers": 3,
-     "penalty": 10,
-     "budget": 117.2,
+     "penalty": 0,
+     "budget": 117.6,
      "cost": 116.1,
      "struct": "2D1C",
      "valW": 1,
-     "xPts": 297.2,
-     "pts": 254,
-     "total": 2328
+     "xPts": 307.2,
+     "pts": 264,
+     "total": 2157
     },
     {
      "gd": 8,
@@ -17256,13 +18004,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 119.9,
+     "budget": 120.3,
      "cost": 118.2,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 274.5,
      "pts": 243,
-     "total": 2571
+     "total": 2400
     },
     {
      "gd": 9,
@@ -17281,13 +18029,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 122,
+     "budget": 122.4,
      "cost": 119.2,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 414.4,
      "pts": 371,
-     "total": 2942
+     "total": 2771
     },
     {
      "gd": 10,
@@ -17306,13 +18054,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 125.1,
+     "budget": 125.5,
      "cost": 117,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 299.3,
      "pts": 259,
-     "total": 3201
+     "total": 3030
     },
     {
      "gd": 11,
@@ -17331,13 +18079,13 @@
      "ff": null,
      "transfers": 1,
      "penalty": 0,
-     "budget": 128.2,
+     "budget": 128.6,
      "cost": 114.7,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 297.6,
      "pts": 258,
-     "total": 3459
+     "total": 3288
     },
     {
      "gd": 12,
@@ -17356,13 +18104,13 @@
      "ff": null,
      "transfers": 3,
      "penalty": 0,
-     "budget": 131.5,
+     "budget": 131.9,
      "cost": 117.9,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 326.1,
      "pts": 303,
-     "total": 3762
+     "total": 3591
     },
     {
      "gd": 13,
@@ -17381,13 +18129,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 133.6,
+     "budget": 134,
      "cost": 118.6,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 598,
      "pts": 565,
-     "total": 4327
+     "total": 4156
     },
     {
      "gd": 14,
@@ -17406,13 +18154,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 136.9,
+     "budget": 137.3,
      "cost": 122,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 249.9,
      "pts": 231,
-     "total": 4558
+     "total": 4387
     },
     {
      "gd": 15,
@@ -17431,13 +18179,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 139,
+     "budget": 139.4,
      "cost": 124.7,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 332.4,
      "pts": 306,
-     "total": 4864
+     "total": 4693
     },
     {
      "gd": 16,
@@ -17456,13 +18204,13 @@
      "ff": null,
      "transfers": 3,
      "penalty": 10,
-     "budget": 142.3,
+     "budget": 142.7,
      "cost": 128,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 380.7,
      "pts": 359,
-     "total": 5223
+     "total": 5052
     },
     {
      "gd": 17,
@@ -17481,13 +18229,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 145.4,
+     "budget": 145.8,
      "cost": 126.5,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 336.8,
      "pts": 317,
-     "total": 5540
+     "total": 5369
     },
     {
      "gd": 18,
@@ -17506,17 +18254,17 @@
      "ff": null,
      "transfers": 1,
      "penalty": 0,
-     "budget": 148.7,
+     "budget": 149.1,
      "cost": 130.2,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 288.5,
      "pts": 280,
-     "total": 5820
+     "total": 5649
     },
     {
      "gd": 19,
-     "chip": "noneg",
+     "chip": null,
      "team": [
       "HAM",
       "LAW",
@@ -17531,13 +18279,13 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 150.4,
+     "budget": 150.8,
      "cost": 136.7,
      "struct": "2D1C",
      "valW": 1,
-     "xPts": 337.2,
-     "pts": 332,
-     "total": 6152
+     "xPts": 299.2,
+     "pts": 294,
+     "total": 5943
     },
     {
      "gd": 20,
@@ -17556,63 +18304,88 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 151.7,
+     "budget": 152.1,
      "cost": 137.8,
      "struct": "2D1C",
      "valW": 1,
      "xPts": 355.5,
      "pts": 351,
-     "total": 6503
+     "total": 6294
     },
     {
      "gd": 21,
-     "chip": "finalfix",
+     "chip": "limitless",
      "team": [
-      "GAS",
-      "SAI",
+      "HAM",
+      "NOR",
       "VER",
       "PIA",
-      "BOR",
-      "ALP",
-      "MCL"
+      "ANT",
+      "MCL",
+      "MER"
      ],
      "boost": "VER",
      "x3": null,
-     "ff": "BOR -> NOR",
+     "ff": null,
      "transfers": 5,
-     "penalty": 20,
-     "budget": 153.2,
-     "cost": 125.3,
-     "struct": "2D1C",
+     "penalty": 0,
+     "budget": 153.6,
+     "cost": 197.8,
+     "struct": "5D2C",
      "valW": 1,
-     "xPts": 401.2,
-     "pts": 420,
-     "total": 6923
+     "xPts": 490,
+     "pts": 490,
+     "total": 6784
     },
     {
      "gd": 22,
-     "chip": null,
+     "chip": "wildcard",
      "team": [
-      "SAI",
+      "PER",
       "PIA",
       "HAD",
-      "BOR",
       "ANT",
+      "CAM",
       "MER",
       "AUD"
      ],
      "boost": "ANT",
      "x3": null,
      "ff": null,
-     "transfers": 4,
-     "penalty": 20,
-     "budget": 156.3,
-     "cost": 129.4,
+     "transfers": 6,
+     "penalty": 0,
+     "budget": 155.3,
+     "cost": 121.8,
      "struct": "2D1C",
      "valW": 1,
-     "xPts": 257.2,
-     "pts": 255,
-     "total": 7178
+     "xPts": 276.8,
+     "pts": 276,
+     "total": 7060
+    },
+    {
+     "gd": 23,
+     "chip": "finalfix",
+     "team": [
+      "PER",
+      "VER",
+      "HAD",
+      "ANT",
+      "CAM",
+      "MER",
+      "WIL"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": "HAD -> PIA",
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 156.1,
+     "cost": 129,
+     "struct": "2D1C",
+     "valW": 1,
+     "xPts": 290,
+     "pts": 314,
+     "total": 7374
     }
    ],
    "chipsLeft": [
@@ -17626,7 +18399,7 @@
   {
    "name": "oracle:1D2C/budget-hindsight",
    "src": "oracle",
-   "total": 7370,
+   "total": 7672,
    "rows": [
     {
      "gd": 1,
@@ -18133,33 +18906,33 @@
      "chip": "finalfix",
      "team": [
       "GAS",
+      "LAW",
       "SAI",
       "VER",
-      "HAD",
       "COL",
       "MCL",
       "MER"
      ],
      "boost": "VER",
      "x3": null,
-     "ff": "HAD -> PIA",
+     "ff": "LAW -> PIA",
      "transfers": 4,
      "penalty": 20,
      "budget": 146.1,
-     "cost": 136.1,
+     "cost": 131.3,
      "struct": "1D2C",
      "valW": 1,
-     "xPts": 380.2,
-     "pts": 425,
-     "total": 7093
+     "xPts": 382,
+     "pts": 422,
+     "total": 7090
     },
     {
      "gd": 22,
      "chip": null,
      "team": [
+      "LAW",
       "SAI",
       "HAD",
-      "BOR",
       "COL",
       "ANT",
       "MCL",
@@ -18170,13 +18943,38 @@
      "ff": null,
      "transfers": 2,
      "penalty": 0,
-     "budget": 148.7,
-     "cost": 135,
+     "budget": 149.1,
+     "cost": 140.3,
      "struct": "1D2C",
      "valW": 1,
-     "xPts": 279.2,
-     "pts": 277,
-     "total": 7370
+     "xPts": 276.4,
+     "pts": 275,
+     "total": 7365
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "LAW",
+      "SAI",
+      "VER",
+      "HAD",
+      "COL",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 150.5,
+     "cost": 143.5,
+     "struct": "1D2C",
+     "valW": 1,
+     "xPts": 307,
+     "pts": 307,
+     "total": 7672
     }
    ],
    "chipsLeft": [
@@ -18190,7 +18988,7 @@
   {
    "name": "oracle:2D2C/budget-hindsight",
    "src": "oracle",
-   "total": 7029,
+   "total": 7353,
    "rows": [
     {
      "gd": 1,
@@ -18721,11 +19519,11 @@
      "gd": 22,
      "chip": null,
      "team": [
-      "PER",
       "SAI",
       "PIA",
       "BOR",
       "ANT",
+      "CAM",
       "MCL",
       "MER"
      ],
@@ -18735,12 +19533,37 @@
      "transfers": 2,
      "penalty": 0,
      "budget": 139.6,
-     "cost": 136.5,
+     "cost": 138.3,
      "struct": "2D2C",
      "valW": 1,
-     "xPts": 303.7,
-     "pts": 302,
-     "total": 7029
+     "xPts": 302.1,
+     "pts": 301,
+     "total": 7028
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "SAI",
+      "VER",
+      "PIA",
+      "BEA",
+      "CAM",
+      "MCL",
+      "MER"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 140.7,
+     "cost": 138.5,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 325,
+     "pts": 325,
+     "total": 7353
     }
    ],
    "chipsLeft": [
@@ -18754,7 +19577,7 @@
   {
    "name": "oracle:meta/budget-hindsight",
    "src": "oracle",
-   "total": 7605,
+   "total": 7928,
    "rows": [
     {
      "gd": 1,
@@ -18783,7 +19606,7 @@
     },
     {
      "gd": 2,
-     "chip": "wildcard",
+     "chip": null,
      "team": [
       "LAW",
       "PER",
@@ -18797,14 +19620,14 @@
      "x3": null,
      "ff": null,
      "transfers": 4,
-     "penalty": 0,
+     "penalty": 20,
      "budget": 103.3,
      "cost": 103.2,
      "struct": "1D2C",
      "valW": 1,
-     "xPts": 546.3,
-     "pts": 477,
-     "total": 717
+     "xPts": 526.3,
+     "pts": 457,
+     "total": 697
     },
     {
      "gd": 3,
@@ -18829,7 +19652,7 @@
      "valW": 1,
      "xPts": 360,
      "pts": 294,
-     "total": 1011
+     "total": 991
     },
     {
      "gd": 4,
@@ -18854,7 +19677,7 @@
      "valW": 1,
      "xPts": 499,
      "pts": 499,
-     "total": 1510
+     "total": 1490
     },
     {
      "gd": 5,
@@ -18879,7 +19702,7 @@
      "valW": 1,
      "xPts": 374.8,
      "pts": 337,
-     "total": 1847
+     "total": 1827
     },
     {
      "gd": 6,
@@ -18904,7 +19727,7 @@
      "valW": 1,
      "xPts": 278.3,
      "pts": 263,
-     "total": 2110
+     "total": 2090
     },
     {
      "gd": 7,
@@ -18929,7 +19752,7 @@
      "valW": 1,
      "xPts": 318.6,
      "pts": 285,
-     "total": 2395
+     "total": 2375
     },
     {
      "gd": 8,
@@ -18954,7 +19777,7 @@
      "valW": 1,
      "xPts": 291.5,
      "pts": 260,
-     "total": 2655
+     "total": 2635
     },
     {
      "gd": 9,
@@ -18979,7 +19802,7 @@
      "valW": 1,
      "xPts": 423.4,
      "pts": 380,
-     "total": 3035
+     "total": 3015
     },
     {
      "gd": 10,
@@ -19004,7 +19827,7 @@
      "valW": 1,
      "xPts": 294.6,
      "pts": 266,
-     "total": 3301
+     "total": 3281
     },
     {
      "gd": 11,
@@ -19029,7 +19852,7 @@
      "valW": 1,
      "xPts": 304.8,
      "pts": 276,
-     "total": 3577
+     "total": 3557
     },
     {
      "gd": 12,
@@ -19054,7 +19877,7 @@
      "valW": 1,
      "xPts": 390.8,
      "pts": 371,
-     "total": 3948
+     "total": 3928
     },
     {
      "gd": 13,
@@ -19079,7 +19902,7 @@
      "valW": 1,
      "xPts": 620,
      "pts": 602,
-     "total": 4550
+     "total": 4530
     },
     {
      "gd": 14,
@@ -19104,7 +19927,7 @@
      "valW": 1,
      "xPts": 282,
      "pts": 264,
-     "total": 4814
+     "total": 4794
     },
     {
      "gd": 15,
@@ -19129,7 +19952,7 @@
      "valW": 1,
      "xPts": 343.2,
      "pts": 324,
-     "total": 5138
+     "total": 5118
     },
     {
      "gd": 16,
@@ -19154,7 +19977,7 @@
      "valW": 1,
      "xPts": 384.8,
      "pts": 368,
-     "total": 5506
+     "total": 5486
     },
     {
      "gd": 17,
@@ -19179,7 +20002,7 @@
      "valW": 1,
      "xPts": 377,
      "pts": 359,
-     "total": 5865
+     "total": 5845
     },
     {
      "gd": 18,
@@ -19204,7 +20027,7 @@
      "valW": 1,
      "xPts": 311,
      "pts": 302,
-     "total": 6167
+     "total": 6147
     },
     {
      "gd": 19,
@@ -19229,7 +20052,7 @@
      "valW": 1,
      "xPts": 346.8,
      "pts": 342,
-     "total": 6509
+     "total": 6489
     },
     {
      "gd": 20,
@@ -19254,16 +20077,16 @@
      "valW": 1,
      "xPts": 360.5,
      "pts": 366,
-     "total": 6875
+     "total": 6855
     },
     {
      "gd": 21,
-     "chip": null,
+     "chip": "wildcard",
      "team": [
+      "GAS",
       "SAI",
       "VER",
       "PIA",
-      "BOR",
       "COL",
       "MCL",
       "MER"
@@ -19271,15 +20094,15 @@
      "boost": "VER",
      "x3": null,
      "ff": null,
-     "transfers": 4,
-     "penalty": 10,
+     "transfers": 5,
+     "penalty": 0,
      "budget": 147,
-     "cost": 140.3,
+     "cost": 142.3,
      "struct": "2D2C",
      "valW": 1,
-     "xPts": 426,
-     "pts": 421,
-     "total": 7296
+     "xPts": 448,
+     "pts": 443,
+     "total": 7298
     },
     {
      "gd": 22,
@@ -19287,24 +20110,49 @@
      "team": [
       "PIA",
       "HAD",
-      "BOR",
       "COL",
       "ANT",
+      "CAM",
       "MCL",
       "MER"
      ],
      "boost": "ANT",
      "x3": null,
      "ff": null,
-     "transfers": 2,
-     "penalty": 0,
+     "transfers": 3,
+     "penalty": 10,
      "budget": 149.5,
-     "cost": 149.4,
+     "cost": 147.2,
      "struct": "2D2C",
      "valW": 1,
-     "xPts": 311.3,
-     "pts": 309,
-     "total": 7605
+     "xPts": 298.1,
+     "pts": 297,
+     "total": 7595
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "VER",
+      "PIA",
+      "HAD",
+      "COL",
+      "CAM",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 150.6,
+     "cost": 150.1,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 333,
+     "pts": 333,
+     "total": 7928
     }
    ],
    "chipsLeft": [
@@ -19318,7 +20166,7 @@
   {
    "name": "oracle:meta-alt/budget-hindsight",
    "src": "oracle",
-   "total": 7413,
+   "total": 7736,
    "rows": [
     {
      "gd": 1,
@@ -19824,7 +20672,7 @@
      "gd": 21,
      "chip": "wildcard",
      "team": [
-      "SAI",
+      "GAS",
       "STR",
       "VER",
       "PIA",
@@ -19838,19 +20686,19 @@
      "transfers": 6,
      "penalty": 0,
      "budget": 137.7,
-     "cost": 136.9,
+     "cost": 137.5,
      "struct": "2D2C",
      "valW": 1,
-     "xPts": 442.8,
-     "pts": 439,
-     "total": 7115
+     "xPts": 441.8,
+     "pts": 438,
+     "total": 7114
     },
     {
      "gd": 22,
      "chip": null,
      "team": [
+      "GAS",
       "PER",
-      "SAI",
       "PIA",
       "COL",
       "ANT",
@@ -19863,12 +20711,37 @@
      "transfers": 2,
      "penalty": 0,
      "budget": 139.6,
-     "cost": 137.1,
+     "cost": 137.7,
      "struct": "2D2C",
      "valW": 1,
-     "xPts": 299.7,
-     "pts": 298,
-     "total": 7413
+     "xPts": 296.1,
+     "pts": 294,
+     "total": 7408
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "GAS",
+      "PER",
+      "VER",
+      "PIA",
+      "COL",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 141.7,
+     "cost": 141.6,
+     "struct": "2D2C",
+     "valW": 1,
+     "xPts": 328,
+     "pts": 328,
+     "total": 7736
     }
    ],
    "chipsLeft": [
@@ -19882,7 +20755,7 @@
   {
    "name": "oracle:budget-none",
    "src": "oracle",
-   "total": 7338,
+   "total": 7685,
    "rows": [
     {
      "gd": 1,
@@ -20394,28 +21267,28 @@
       "VER",
       "PIA",
       "MCL",
-      "MER"
+      "RBR"
      ],
      "boost": "VER",
      "x3": null,
      "ff": null,
-     "transfers": 5,
-     "penalty": 20,
+     "transfers": 4,
+     "penalty": 10,
      "budget": 152.4,
-     "cost": 151.1,
+     "cost": 150.7,
      "struct": "3D2C",
      "valW": 1,
-     "xPts": 435,
-     "pts": 433,
-     "total": 7023
+     "xPts": 441.6,
+     "pts": 439,
+     "total": 7029
     },
     {
      "gd": 22,
      "chip": null,
      "team": [
       "BOT",
-      "NOR",
       "PER",
+      "VER",
       "PIA",
       "ANT",
       "MCL",
@@ -20424,15 +21297,40 @@
      "boost": "ANT",
      "x3": null,
      "ff": null,
-     "transfers": 2,
-     "penalty": 0,
-     "budget": 153.4,
-     "cost": 150.4,
+     "transfers": 3,
+     "penalty": 10,
+     "budget": 153.7,
+     "cost": 153.5,
      "struct": "3D2C",
      "valW": 1,
-     "xPts": 316.2,
-     "pts": 315,
-     "total": 7338
+     "xPts": 308.2,
+     "pts": 307,
+     "total": 7336
+    },
+    {
+     "gd": 23,
+     "chip": null,
+     "team": [
+      "PER",
+      "STR",
+      "VER",
+      "PIA",
+      "ANT",
+      "MER",
+      "RBR"
+     ],
+     "boost": "VER",
+     "x3": null,
+     "ff": null,
+     "transfers": 2,
+     "penalty": 0,
+     "budget": 154.9,
+     "cost": 154.8,
+     "struct": "3D2C",
+     "valW": 1,
+     "xPts": 349,
+     "pts": 349,
+     "total": 7685
     }
    ],
    "chipsLeft": [
@@ -20444,12 +21342,12 @@
     "finalfix"
    ],
    "inHand": {
-    "wildcard": 16.9,
-    "limitless": 29.3,
-    "x3": 85.2,
-    "noneg": 4.6,
+    "wildcard": 0,
+    "limitless": 0,
+    "x3": 0,
+    "noneg": 0,
     "autopilot": 0,
-    "finalfix": 5.4
+    "finalfix": 0
    },
    "reached": null
   }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:01Z",
+ "generated": "2026-12-08T15:06Z",
  "N": 4000,
  "passes": 1,
  "rounds": [
@@ -20,35 +20,20 @@
   19,
   20,
   21,
-  22
+  22,
+  23
  ],
  "holdout": {
   "rounds": [
-   20,
    21,
-   22
+   22,
+   23
   ],
-  "shipped": 8.192,
-  "fitted": 8.234,
-  "dCrps": 0.043,
-  "se": 0.007,
+  "shipped": 8.047,
+  "fitted": 8.067,
+  "dCrps": 0.02,
+  "se": 0.023,
   "folds": [
-   {
-    "gd": 20,
-    "train": [
-     5,
-     19
-    ],
-    "shipped": 7.064,
-    "fitted": 7.114,
-    "dCrps": 0.05,
-    "changes": [
-     {
-      "setting": "SIM.teamSd",
-      "fitted": 0
-     }
-    ]
-   },
    {
     "gd": 21,
     "train": [
@@ -71,9 +56,9 @@
      5,
      21
     ],
-    "shipped": 5.997,
-    "fitted": 6.025,
-    "dCrps": 0.029,
+    "shipped": 5.9,
+    "fitted": 5.937,
+    "dCrps": 0.037,
     "changes": [
      {
       "setting": "SIM.teamSd",
@@ -84,42 +69,72 @@
       "fitted": 0.04
      }
     ]
+   },
+   {
+    "gd": 23,
+    "train": [
+     5,
+     22
+    ],
+    "shipped": 6.726,
+    "fitted": 6.701,
+    "dCrps": -0.025,
+    "changes": [
+     {
+      "setting": "SIM.qSd",
+      "fitted": 0.12
+     },
+     {
+      "setting": "SIM.tau",
+      "fitted": 0.03
+     },
+     {
+      "setting": "SIM.scNoise",
+      "fitted": 1.6
+     }
+    ]
    }
   ]
  },
  "shipped": {
-  "crps": 8.656,
-  "mae": 12.011,
-  "rho": 0.747,
-  "cover80": 0.798,
-  "cover50": 0.512
+  "crps": 8.553,
+  "mae": 11.874,
+  "rho": 0.745,
+  "cover80": 0.797,
+  "cover50": 0.517
  },
  "fitted": {
-  "crps": 8.636,
-  "mae": 11.996,
-  "rho": 0.749,
-  "cover80": 0.795,
-  "cover50": 0.524
+  "crps": 8.513,
+  "mae": 11.82,
+  "rho": 0.744,
+  "cover80": 0.789,
+  "cover50": 0.514
  },
  "changes": [
   {
-   "setting": "SIM.qSd",
-   "shipped": 0.2,
-   "fitted": 0.12,
+   "setting": "MODEL.paceShrink",
+   "shipped": 0.8,
+   "fitted": 0.9,
    "folds": 0
   },
   {
    "setting": "SIM.tau",
    "shipped": 0.07,
-   "fitted": 0.03,
+   "fitted": 0.05,
    "folds": 0
   },
   {
-   "setting": "SIM.scNoise",
-   "shipped": 1.35,
-   "fitted": 1.6,
+   "setting": "SIM.oddsW",
+   "shipped": 0.5,
+   "fitted": 0.75,
+   "folds": 0
+  },
+  {
+   "setting": "MODEL.prior",
+   "shipped": 1.5,
+   "fitted": 0.5,
    "folds": 0
   }
  ],
- "minutes": 22.1
+ "minutes": 23.8
 }
