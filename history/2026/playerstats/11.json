@@ -769,9 +769,24 @@
         "IsActive": 1,
         "StatsWise": [
           {
+            "Frequency": "-",
+            "Event": "Total",
+            "Value": 4
+          },
+          {
+            "Frequency": "17th",
+            "Event": "Race Position",
+            "Value": 0
+          },
+          {
             "Frequency": "17th",
             "Event": "Qualifying Position",
             "Value": 0
+          },
+          {
+            "Frequency": "4",
+            "Event": "race overtake bonus",
+            "Value": 4
           }
         ]
       }
@@ -787,7 +802,7 @@
           {
             "Frequency": "-",
             "Event": "Total",
-            "Value": -7
+            "Value": -3
           },
           {
             "Frequency": "13",
@@ -830,9 +845,9 @@
             "Value": -12
           },
           {
-            "Frequency": "93",
+            "Frequency": "97",
             "Event": "race overtake bonus",
-            "Value": 93
+            "Value": 97
           },
           {
             "Frequency": "-",
@@ -2056,7 +2071,7 @@
             "RaceDayId": 7423,
             "TeamId": 210,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -3887,7 +3902,7 @@
             "OldPlayerValue": 3.8,
             "RaceDayId": 7423,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -3899,16 +3914,32 @@
             "SessionNumber": "0",
             "SessionStartDate": "2026-12-06T17:00:00+04:00",
             "Season": "2026",
-            "IsPlayed": 0,
-            "StatsWise": []
+            "IsPlayed": 1,
+            "StatsWise": [
+              {
+                "Frequency": "-",
+                "Event": "Total",
+                "Value": 4
+              },
+              {
+                "Frequency": "17th",
+                "Event": "Race Position",
+                "Value": 0
+              },
+              {
+                "Frequency": "4",
+                "Event": "race overtake bonus",
+                "Value": 4
+              }
+            ]
           }
         ]
       }
     ]
   },
   "FeedTime": {
-    "UTCTime": "12/5/2026 7:23:57 PM",
-    "ISTTime": "12/6/2026 12:53:57 AM",
-    "CESTTime": "12/5/2026 8:23:57 PM"
+    "UTCTime": "12/6/2026 8:01:31 PM",
+    "ISTTime": "12/7/2026 1:31:31 AM",
+    "CESTTime": "12/6/2026 9:01:31 PM"
   }
 }

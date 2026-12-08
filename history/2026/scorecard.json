@@ -203,37 +203,37 @@
   },
   {
    "gd": 23,
-   "crps": null,
-   "crpsNaive": 9.822,
-   "mae": 12.42,
-   "maeNaive": 13.92,
-   "team": 46,
-   "teamNaive": 58,
-   "teamBest": 74
+   "crps": 6.72,
+   "crpsNaive": 7.872,
+   "mae": 9.62,
+   "maeNaive": 11.19,
+   "team": 204,
+   "teamNaive": 145,
+   "teamBest": 282
   }
  ],
  "T1": {
-  "rounds": 18,
-  "crps": 8.652,
-  "crpsNaive": 9.595,
-  "skill": 0.098,
-  "dCrps": -0.943,
-  "se": 0.212,
-  "target2x": 7.71
+  "rounds": 19,
+  "crps": 8.551,
+  "crpsNaive": 9.504,
+  "skill": 0.1,
+  "dCrps": -0.954,
+  "se": 0.201,
+  "target2x": 7.6
  },
  "mae": {
-  "model": 12.34,
-  "naive": 13.17,
-  "d": -0.83,
+  "model": 12.19,
+  "naive": 13.03,
+  "d": -0.84,
   "se": 0.31
  },
  "T2": {
   "D": {
    "top": 8,
-   "model": 0.353,
-   "naive": 0.272,
-   "edge": 0.081,
-   "se": 0.037
+   "model": 0.396,
+   "naive": 0.303,
+   "edge": 0.093,
+   "se": 0.04
   },
   "C": {
    "top": 4,
@@ -244,12 +244,12 @@
   }
  },
  "T3": {
-  "team": 3416,
-  "teamNaive": 3559,
-  "teamBest": 5363,
-  "perRound": -7.5,
-  "se": 9.7,
-  "sdPerRound": 42.1
+  "team": 3574,
+  "teamNaive": 3646,
+  "teamBest": 5571,
+  "perRound": -3.8,
+  "se": 10.3,
+  "sdPerRound": 44.8
  },
  "T3b": {
   "rounds": [
@@ -276,11 +276,11 @@
    22,
    23
   ],
-  "team": 4545,
-  "teamNaive": 4918,
-  "teamBest": 6966,
-  "perRound": -17.0,
-  "se": 16.1,
+  "team": 4781,
+  "teamNaive": 5045,
+  "teamBest": 7203,
+  "perRound": -12,
+  "se": 17.1,
   "budget": 116.1,
   "budgetNaive": 124.9,
   "budgetBest": 129.9,
@@ -455,19 +455,19 @@
    },
    {
     "gd": 23,
-    "team": 68,
-    "teamNaive": 64,
-    "teamBest": 85,
+    "team": 304,
+    "teamNaive": 191,
+    "teamBest": 322,
     "budget": 116.1,
     "budgetNaive": 124.9
    }
   ]
  },
  "floor": {
-  "pDnf": 0.172,
-  "dnfVar": 134.3,
-  "withinVar": 193.7,
-  "share": 0.69,
-  "dnfCrps": 4.2
+  "pDnf": 0.178,
+  "dnfVar": 143.0,
+  "withinVar": 192.6,
+  "share": 0.74,
+  "dnfCrps": 4.39
  }
 }

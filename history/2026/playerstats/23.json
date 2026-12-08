@@ -1041,7 +1041,7 @@
           {
             "Frequency": "-",
             "Event": "Total",
-            "Value": 3
+            "Value": 23
           },
           {
             "Frequency": "-",
@@ -1050,8 +1050,28 @@
           },
           {
             "Frequency": "-",
+            "Event": "Race Position",
+            "Value": 2
+          },
+          {
+            "Frequency": "-",
             "Event": "Qualifying Position",
             "Value": 0
+          },
+          {
+            "Frequency": "4",
+            "Event": "Race position gained",
+            "Value": 4
+          },
+          {
+            "Frequency": "-",
+            "Event": "Fastest Pitstop",
+            "Value": 5
+          },
+          {
+            "Frequency": "9",
+            "Event": "race overtake bonus",
+            "Value": 9
           }
         ]
       }
@@ -1067,7 +1087,7 @@
           {
             "Frequency": "-",
             "Event": "Total",
-            "Value": 469
+            "Value": 489
           },
           {
             "Frequency": "-",
@@ -1092,7 +1112,7 @@
           {
             "Frequency": "-",
             "Event": "Race Position",
-            "Value": 85
+            "Value": 87
           },
           {
             "Frequency": "-",
@@ -1130,9 +1150,9 @@
             "Value": -1
           },
           {
-            "Frequency": "60",
+            "Frequency": "64",
             "Event": "Race position gained",
-            "Value": 60
+            "Value": 64
           },
           {
             "Frequency": "29",
@@ -1142,12 +1162,12 @@
           {
             "Frequency": "-",
             "Event": "Fastest Pitstop",
-            "Value": 50
+            "Value": 55
           },
           {
-            "Frequency": "219",
+            "Frequency": "228",
             "Event": "race overtake bonus",
-            "Value": 219
+            "Value": 228
           },
           {
             "Frequency": "-",
@@ -2371,7 +2391,7 @@
             "RaceDayId": 7423,
             "TeamId": 23,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -4587,7 +4607,7 @@
             "OldPlayerValue": 18.2,
             "RaceDayId": 7423,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -4599,16 +4619,42 @@
             "SessionNumber": "0",
             "SessionStartDate": "2026-12-06T17:00:00+04:00",
             "Season": "2026",
-            "IsPlayed": 0,
-            "StatsWise": []
+            "IsPlayed": 1,
+            "StatsWise": [
+              {
+                "Frequency": "-",
+                "Event": "Total",
+                "Value": 20
+              },
+              {
+                "Frequency": "-",
+                "Event": "Race Position",
+                "Value": 2
+              },
+              {
+                "Frequency": "4",
+                "Event": "Race position gained",
+                "Value": 4
+              },
+              {
+                "Frequency": "-",
+                "Event": "Fastest Pitstop",
+                "Value": 5
+              },
+              {
+                "Frequency": "9",
+                "Event": "race overtake bonus",
+                "Value": 9
+              }
+            ]
           }
         ]
       }
     ]
   },
   "FeedTime": {
-    "UTCTime": "12/5/2026 7:23:58 PM",
-    "ISTTime": "12/6/2026 12:53:58 AM",
-    "CESTTime": "12/5/2026 8:23:58 PM"
+    "UTCTime": "12/6/2026 8:01:32 PM",
+    "ISTTime": "12/7/2026 1:31:32 AM",
+    "CESTTime": "12/6/2026 9:01:32 PM"
   }
 }

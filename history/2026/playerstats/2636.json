@@ -1121,7 +1121,12 @@
           {
             "Frequency": "-",
             "Event": "Total",
-            "Value": 13
+            "Value": 8
+          },
+          {
+            "Frequency": "-",
+            "Event": "Race Position",
+            "Value": 0
           },
           {
             "Frequency": "-",
@@ -1130,8 +1135,28 @@
           },
           {
             "Frequency": "-",
+            "Event": "Race not classified ",
+            "Value": -20
+          },
+          {
+            "Frequency": "-",
             "Event": "Both Driver Q3",
             "Value": 10
+          },
+          {
+            "Frequency": "3",
+            "Event": "Race Position lost",
+            "Value": -3
+          },
+          {
+            "Frequency": "-",
+            "Event": "Fastest Pitstop",
+            "Value": 10
+          },
+          {
+            "Frequency": "8",
+            "Event": "race overtake bonus",
+            "Value": 8
           }
         ]
       }
@@ -1147,7 +1172,7 @@
           {
             "Frequency": "-",
             "Event": "Total",
-            "Value": 687
+            "Value": 682
           },
           {
             "Frequency": "-",
@@ -1187,7 +1212,7 @@
           {
             "Frequency": "-",
             "Event": "Race not classified ",
-            "Value": -100
+            "Value": -120
           },
           {
             "Frequency": "-",
@@ -1210,9 +1235,9 @@
             "Value": 94
           },
           {
-            "Frequency": "22",
+            "Frequency": "25",
             "Event": "Race Position lost",
-            "Value": -22
+            "Value": -25
           },
           {
             "Frequency": "-",
@@ -1222,7 +1247,7 @@
           {
             "Frequency": "-",
             "Event": "Fastest Pitstop",
-            "Value": 133
+            "Value": 143
           },
           {
             "Frequency": "-",
@@ -1230,9 +1255,9 @@
             "Value": 30
           },
           {
-            "Frequency": "201",
+            "Frequency": "209",
             "Event": "race overtake bonus",
-            "Value": 201
+            "Value": 209
           },
           {
             "Frequency": "-",
@@ -2456,7 +2481,7 @@
             "RaceDayId": 7423,
             "TeamId": 2636,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -4752,7 +4777,7 @@
             "OldPlayerValue": 18.9,
             "RaceDayId": 7423,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -4764,16 +4789,47 @@
             "SessionNumber": "0",
             "SessionStartDate": "2026-12-06T17:00:00+04:00",
             "Season": "2026",
-            "IsPlayed": 0,
-            "StatsWise": []
+            "IsPlayed": 1,
+            "StatsWise": [
+              {
+                "Frequency": "-",
+                "Event": "Total",
+                "Value": -5
+              },
+              {
+                "Frequency": "-",
+                "Event": "Race Position",
+                "Value": 0
+              },
+              {
+                "Frequency": "-",
+                "Event": "Race not classified ",
+                "Value": -20
+              },
+              {
+                "Frequency": "3",
+                "Event": "Race Position lost",
+                "Value": -3
+              },
+              {
+                "Frequency": "-",
+                "Event": "Fastest Pitstop",
+                "Value": 10
+              },
+              {
+                "Frequency": "8",
+                "Event": "race overtake bonus",
+                "Value": 8
+              }
+            ]
           }
         ]
       }
     ]
   },
   "FeedTime": {
-    "UTCTime": "12/5/2026 7:23:58 PM",
-    "ISTTime": "12/6/2026 12:53:58 AM",
-    "CESTTime": "12/5/2026 8:23:58 PM"
+    "UTCTime": "12/6/2026 8:01:32 PM",
+    "ISTTime": "12/7/2026 1:31:32 AM",
+    "CESTTime": "12/6/2026 9:01:32 PM"
   }
 }

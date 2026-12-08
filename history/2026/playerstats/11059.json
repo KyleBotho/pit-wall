@@ -794,9 +794,29 @@
         "IsActive": 1,
         "StatsWise": [
           {
+            "Frequency": "-",
+            "Event": "Total",
+            "Value": 8
+          },
+          {
+            "Frequency": "11th",
+            "Event": "Race Position",
+            "Value": 0
+          },
+          {
             "Frequency": "13th",
             "Event": "Qualifying Position",
             "Value": 0
+          },
+          {
+            "Frequency": "2",
+            "Event": "Race position gained",
+            "Value": 2
+          },
+          {
+            "Frequency": "6",
+            "Event": "race overtake bonus",
+            "Value": 6
           }
         ]
       }
@@ -812,7 +832,7 @@
           {
             "Frequency": "-",
             "Event": "Total",
-            "Value": 140
+            "Value": 148
           },
           {
             "Frequency": "2",
@@ -850,9 +870,9 @@
             "Value": -60
           },
           {
-            "Frequency": "38",
+            "Frequency": "40",
             "Event": "Race position gained",
-            "Value": 38
+            "Value": 40
           },
           {
             "Frequency": "9",
@@ -860,9 +880,9 @@
             "Value": -9
           },
           {
-            "Frequency": "111",
+            "Frequency": "117",
             "Event": "race overtake bonus",
-            "Value": 111
+            "Value": 117
           },
           {
             "Frequency": "-",
@@ -2086,7 +2106,7 @@
             "RaceDayId": 7423,
             "TeamId": 23,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -3967,7 +3987,7 @@
             "OldPlayerValue": 7.6,
             "RaceDayId": 7423,
             "DateTime": "12/04/2026 00:00:00",
-            "MatchStatus": "1",
+            "MatchStatus": "4",
             "MeetingLocation": "Yas Marina",
             "MeetingNumber": 23,
             "MeetingName": "Abu Dhabi Grand Prix",
@@ -3979,16 +3999,37 @@
             "SessionNumber": "0",
             "SessionStartDate": "2026-12-06T17:00:00+04:00",
             "Season": "2026",
-            "IsPlayed": 0,
-            "StatsWise": []
+            "IsPlayed": 1,
+            "StatsWise": [
+              {
+                "Frequency": "-",
+                "Event": "Total",
+                "Value": 8
+              },
+              {
+                "Frequency": "11th",
+                "Event": "Race Position",
+                "Value": 0
+              },
+              {
+                "Frequency": "2",
+                "Event": "Race position gained",
+                "Value": 2
+              },
+              {
+                "Frequency": "6",
+                "Event": "race overtake bonus",
+                "Value": 6
+              }
+            ]
           }
         ]
       }
     ]
   },
   "FeedTime": {
-    "UTCTime": "12/5/2026 7:23:56 PM",
-    "ISTTime": "12/6/2026 12:53:56 AM",
-    "CESTTime": "12/5/2026 8:23:56 PM"
+    "UTCTime": "12/6/2026 8:01:30 PM",
+    "ISTTime": "12/7/2026 1:31:30 AM",
+    "CESTTime": "12/6/2026 9:01:30 PM"
   }
 }
